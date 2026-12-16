@@ -136,4 +136,8 @@ engine. The maze environment, the LiDAR ray casting and all five reinforcement-l
 PPO, A2C and SAC) come from fosvirta; this folder adds the experiment, the evaluation and the visuals.
 Documentation: [ganesh-stem.github.io/fosvirta](https://ganesh-stem.github.io/fosvirta/).
 
-This product uses fosvirta, (c) The fosvirta authors.
+## License
+
+The code is under the [MIT License](LICENSE). The videos, GIFs, charts, results and text are under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt them freely, crediting
+"Robots in a maze, by Ganesh Sharma". fosvirta itself has [its own license](https://github.com/ganesh-stem/fosvirta).
