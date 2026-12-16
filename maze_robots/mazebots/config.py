@@ -32,7 +32,8 @@ ENV = dict(
 N_ENVS = 16                    # robots trained in parallel
 TRAIN_MAP_SEED = 7             # training maps; evaluation uses other seeds, so its mazes are unseen
 EVAL_MAP_SEEDS = (101, 102, 103, 104)
-REPLAY_MAP_SEED = 2024         # the maze shown in the animations
+REPLAY_MAP_SEED = 2024         # the maze shown in the GIFs
+VIDEO_MAP_SEEDS = (2024, 2025, 2026)   # the mazes shown, one after another, in the MP4 videos
 SEEDS = (0, 1, 2)              # training seeds per algorithm
 
 

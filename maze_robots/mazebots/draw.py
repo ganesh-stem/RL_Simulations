@@ -1,13 +1,14 @@
-"""One panel of the arena: the maze, and each robot with its LiDAR fan, fading trail, heading and goal."""
+"""One panel of the arena: the maze, and for each robot its rover, the area its LiDAR sees, its track and its goal."""
 import numpy as np
-from matplotlib.collections import LineCollection
 from matplotlib.colors import to_rgba
-from matplotlib.patches import Circle
+from matplotlib.patches import Polygon, RegularPolygon
 
 from . import theme
 from .scene import background
 
-TRAIL = 45                 # steps of trail behind each robot
+# rover outline in robot lengths, nose along +x: a pointed body with a notched tail
+ROVER = np.array([[0.75, 0.0], [-0.45, 0.5], [-0.2, 0.0], [-0.45, -0.5]])
+TRACK_EVERY = 3            # one track dot every this many steps
 
 
 class Panel:
@@ -21,18 +22,17 @@ class Panel:
         ax.set_ylim(0, h)
         ax.set_axis_off()
         self.colors = [to_rgba(theme.robot_color(i)) for i in self.robots]
-        self.rays = LineCollection([], linewidths=0.6, zorder=2)
-        self.trails = [LineCollection([], linewidths=2.2, capstyle="round", zorder=3) for _ in self.robots]
-        self.goals = [Circle(rec.goals[i], 0.9, fill=False, lw=1.8, ec=c, zorder=2) for i, c in zip(self.robots, self.colors)]
-        self.halos = [Circle((0, 0), 0.95, fc=c[:3] + (0.25,), ec="none", zorder=4) for c in self.colors]
-        self.bodies = [Circle((0, 0), 0.55, fc=c, ec="white", lw=0.8, zorder=5) for c in self.colors]
-        self.noses = ax.plot(*np.zeros((2, 0)), color="white", lw=1.6, zorder=6)[0]
-        ax.add_collection(self.rays)
-        for art in self.trails:
-            ax.add_collection(art)
-        for art in self.goals + self.halos + self.bodies:
+        self.angles = np.linspace(-np.pi, np.pi, rec.rays.shape[2], endpoint=False)
+        self.views = [Polygon(np.zeros((3, 2)), closed=True, fc=c[:3] + (0.08,), ec=c[:3] + (0.30,), lw=0.6,
+                              joinstyle="round", zorder=2) for c in self.colors]
+        self.tracks = [ax.scatter([], [], s=5, color=c[:3] + (0.55,), linewidths=0, zorder=3) for c in self.colors]
+        self.goals = [RegularPolygon(rec.goals[i], 4, radius=0.95, fill=False, lw=1.6, ec=c, zorder=3)
+                      for i, c in zip(self.robots, self.colors)]
+        self.rovers = [Polygon(ROVER * 1.6, closed=True, fc=c, ec=theme.BACKGROUND, lw=0.9, joinstyle="round",
+                               zorder=5) for c in self.colors]
+        for art in self.views + self.goals + self.rovers:
             ax.add_patch(art)
-        self.crosses = ax.plot([], [], "x", color=theme.CRASH, ms=9, mew=2.4, zorder=7)[0]
+        self.crosses = ax.plot([], [], "x", color=theme.CRASH, ms=8, mew=2.2, zorder=7)[0]
         self.title = ax.text(0.02, 0.985, title or rec.label, transform=ax.transAxes, va="top", ha="left",
                              color=theme.TEXT, fontsize=13, fontweight="bold", family=theme.FONT, zorder=10,
                              bbox=dict(boxstyle="round,pad=0.3", fc=theme.BACKGROUND, ec="none", alpha=0.85))
@@ -44,51 +44,31 @@ class Panel:
         rec = self.rec
         t = min(t, rec.steps)
         poses, states = rec.poses[t], rec.states[t]
-        ray_segments, ray_colors, nose = [], [], []
         crashed = []
         for k, i in enumerate(self.robots):
             x, y, a = poses[i]
             state, color = states[i], self.colors[k]
-            # trail: older points fade out
-            start = max(0, t - TRAIL)
-            pts = rec.poses[start:t + 1, i, :2]
-            seg = np.stack([pts[:-1], pts[1:]], axis=1) if len(pts) > 1 else np.zeros((0, 2, 2))
-            fade = np.linspace(0.05, 0.85, len(seg))
-            self.trails[k].set_segments(seg)
-            self.trails[k].set_color([color[:3] + (f,) for f in fade])
-            # robot
-            done = state != theme.RUNNING
-            self.bodies[k].center = self.halos[k].center = (x, y)
-            self.bodies[k].set_alpha(0.35 if state == theme.CRASHED else 1.0)
-            self.halos[k].set_visible(not done)
-            # goal: pulses while the robot is on its way, fills in when reached
+            running = state == theme.RUNNING
+            # track: evenly spaced dots along the whole route so far
+            self.tracks[k].set_offsets(rec.poses[0:t + 1:TRACK_EVERY, i, :2])
+            # rover, turned to its heading
+            c, s = np.cos(a), np.sin(a)
+            body = ROVER * 1.6 @ np.array([[c, s], [-s, c]]) + (x, y)
+            self.rovers[k].set_xy(body)
+            self.rovers[k].set_alpha(0.35 if state == theme.CRASHED else 1.0)
+            # what the LiDAR sees: the area inside the ray end points
+            view = self.views[k]
+            view.set_visible(running)
+            if running:
+                d = rec.rays[t, i]
+                view.set_xy(np.column_stack([x + d * np.cos(a + self.angles), y + d * np.sin(a + self.angles)]))
+            # goal: an outlined pad, filled once its robot arrives
             g = self.goals[k]
-            g.set_radius(0.9 + 0.25 * np.sin(t * 0.25 + k))
             g.set_fill(state == theme.REACHED)
-            g.set_facecolor(color[:3] + (0.45,))
-            if done:
-                if state == theme.CRASHED:
-                    crashed.append((x, y))
-                continue
-            nose.append([[x, x + 0.9 * np.cos(a), np.nan], [y, y + 0.9 * np.sin(a), np.nan]])
-            # LiDAR fan
-            for ang, d in zip(a + _angles(rec), rec.rays[t, i]):
-                ray_segments.append([(x, y), (x + d * np.cos(ang), y + d * np.sin(ang))])
-                ray_colors.append(color[:3] + (0.32,))
-        self.rays.set_segments(ray_segments)
-        self.rays.set_color(ray_colors)
-        if nose:
-            nx = np.concatenate([n[0] for n in nose])
-            ny = np.concatenate([n[1] for n in nose])
-            self.noses.set_data(nx, ny)
-        else:
-            self.noses.set_data([], [])
+            g.set_facecolor(color[:3] + (0.6,))
+            if state == theme.CRASHED:
+                crashed.append((x, y))
         self.crosses.set_data(*(np.array(crashed).T if crashed else ([], [])))
         sub = states[self.robots]
         self.hud.set_text(f"step {t:3d}    reached {np.sum(sub == theme.REACHED)}    "
                           f"crashed {np.sum(sub == theme.CRASHED)}    on the way {np.sum(sub == theme.RUNNING)}")
-
-
-def _angles(rec):
-    n = rec.rays.shape[2]
-    return np.linspace(-np.pi, np.pi, n, endpoint=False)

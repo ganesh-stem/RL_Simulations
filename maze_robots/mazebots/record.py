@@ -15,7 +15,7 @@ class Recording:
     poses: np.ndarray        # (steps + 1, robots, 3): x, y, heading
     goals: np.ndarray        # (robots, 2)
     states: np.ndarray       # (steps + 1, robots): theme.RUNNING / REACHED / CRASHED / TIMED_OUT
-    rays: np.ndarray         # (steps + 1, robots, rays): LiDAR distances, for drawing
+    rays: np.ndarray         # (steps + 1, robots, DRAWN_RAYS): what each robot can see, for drawing
 
     @property
     def steps(self):
@@ -31,7 +31,10 @@ class Recording:
         return arrived[self.states[-1] == theme.REACHED]
 
 
-def ray_angles(n=int(config.ENV["rays"])):
+DRAWN_RAYS = 90             # finer than the robots' own 16 rays, so the visible area draws as a smooth shape
+
+
+def ray_angles(n=DRAWN_RAYS):
     return np.linspace(-np.pi, np.pi, n, endpoint=False).astype(np.float32)
 
 

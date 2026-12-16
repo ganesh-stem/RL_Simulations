@@ -1,11 +1,12 @@
 """Train several reinforcement-learning algorithms on the maze task, compare them, and render their runs.
 
-    python run_comparison.py                          # every algorithm, 3 seeds, full budgets (about 45 minutes)
+    python run_comparison.py                          # every algorithm, 3 seeds, full budgets (about an hour)
     python run_comparison.py --quick                  # a 10x smaller budget, 1 seed: a few minutes
     python run_comparison.py --algorithms PPO SAC --seeds 0 1
-    python run_comparison.py --replay-only            # only redraw animations from saved models
+    python run_comparison.py --replay-only            # only redraw the GIFs and videos from saved models
 
-Writes results/results.json, results/*.png, models/<algorithm>.fvrl (the best seed of each) and media/*.gif.
+Writes results/results.json, results/*.png, models/<algorithm>.fvrl (the best seed of each),
+media/*.gif (short previews) and media/*.mp4 (full-HD videos over three unseen mazes).
 """
 import argparse
 import json
@@ -27,6 +28,7 @@ def parse():
     ap.add_argument("--quick", action="store_true", help="--scale 0.1 --seeds 0")
     ap.add_argument("--replay-only", action="store_true", help="skip training; animate the saved models")
     ap.add_argument("--no-gifs", action="store_true")
+    ap.add_argument("--no-videos", action="store_true", help="skip the full-HD MP4 videos (they take a few minutes)")
     ap.add_argument("--out", default=HERE, help="folder for results/, models/ and media/")
     args = ap.parse_args()
     if args.quick:
@@ -70,6 +72,20 @@ def animate_all(algorithms, paths):
     animate.save_still(recs, os.path.join(paths["media"], "comparison.png"), t=60, panel_inches=3.4)
 
 
+def record_videos(algorithms, paths):
+    """Full-HD MP4s: every algorithm on the same three unseen mazes, alone and side by side."""
+    from mazebots import video          # needs ffmpeg
+    scenes = [[] for _ in config.VIDEO_MAP_SEEDS]
+    for algo in algorithms:
+        agent = fv.rl.load(os.path.join(paths["models"], f"{algo.label}.fvrl"))
+        recs = [record.run(agent, algo, config.N_ENVS, map_seed=s, reset_seed=0) for s in config.VIDEO_MAP_SEEDS]
+        for scene, rec in zip(scenes, recs):
+            scene.append(rec)
+        video.algorithm_video(recs, os.path.join(paths["media"], f"{algo.label.lower()}.mp4"))
+        print(f"video  {algo.label:8s} " + "  ".join(str(r.outcome()) for r in recs))
+    video.comparison_video(scenes, os.path.join(paths["media"], "comparison.mp4"))
+
+
 def main():
     args = parse()
     algorithms = [config.by_label(a) for a in args.algorithms]
@@ -80,6 +96,8 @@ def main():
         plots.final_scores(results, os.path.join(paths["results"], "final_scores.png"))
     if not args.no_gifs:
         animate_all(algorithms, paths)
+    if not args.no_videos:
+        record_videos(algorithms, paths)
 
 
 if __name__ == "__main__":

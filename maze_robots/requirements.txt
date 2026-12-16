@@ -3,3 +3,4 @@ numpy
 matplotlib
 pillow
 jupyter        # only for the notebook
+imageio-ffmpeg # only for the videos, if ffmpeg is not installed

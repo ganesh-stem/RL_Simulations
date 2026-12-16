@@ -44,6 +44,14 @@ Success on 64 runs in unseen mazes at the end of training; mean of 3 seeds, with
 The training times differ a little from the planned 150 seconds because they include the 10 evaluations made along
 the way.
 
+## Full-length videos
+
+The GIFs on this page are short previews. The videos are full HD and play **every step of three unseen mazes**:
+
+- [**All five side by side**](media/comparison.mp4), with a live scoreboard of robots that reached their goal or crashed
+- Each algorithm on its own: [DQN](media/dqn.mp4), [Rainbow](media/rainbow.mp4), [PPO](media/ppo.mp4),
+  [A2C](media/a2c.mp4), [SAC](media/sac.mp4)
+
 ## Each algorithm on its own
 
 | DQN | Rainbow | PPO |
@@ -54,10 +62,10 @@ the way.
 |---|---|
 | ![A2C](media/a2c.gif) | ![SAC](media/sac.gif) |
 
-**Reading the animations.** Each robot has its own colour; its goal is the pulsing ring of the same colour, which
-fills in when the robot arrives. The faint fan around a robot is its LiDAR, the fading line its recent path, the
-white tick its heading, and a red cross marks a crash. The bar at the bottom counts robots that reached their goal,
-crashed, or are still on the way. Eight of the sixteen robots are drawn.
+**Reading the animations.** Each robot is an arrow-shaped rover in its own colour, pointing where it is heading. Its
+goal is the diamond of the same colour, which fills in when the robot arrives. The faint shaded area around a rover is
+what its LiDAR can see, the dotted line is the route it has driven, and a red cross marks a crash. The bar at the bottom counts robots that reached their goal,
+crashed, or are still on the way. The GIFs draw eight of the sixteen robots, the videos twelve.
 
 ## The task
 
@@ -114,10 +122,11 @@ algorithm.
 | `mazebots/training.py` | training with a learning curve |
 | `mazebots/evaluate.py` | success rate on unseen mazes |
 | `mazebots/record.py` | running an agent and recording every step |
-| `mazebots/theme.py`, `scene.py`, `draw.py`, `animate.py` | the look: colours, the glowing arena, robots and trails, GIF writing |
+| `mazebots/theme.py`, `scene.py`, `draw.py`, `animate.py` | the look: colours, the glowing arena, rovers, LiDAR view and tracks, GIF writing |
+| `mazebots/video.py` | the full-length MP4 videos and their live scoreboard |
 | `mazebots/plots.py` | the charts |
 | `results/` | `results.json` (every checkpoint of every run) and the charts |
 | `models/` | the best trained agent of each algorithm (`fosvirta.rl.load(path)`) |
-| `media/` | the animations |
+| `media/` | the animations: short GIF previews and full-HD MP4 videos |
 
 This product uses fosvirta, (c) The fosvirta authors. https://github.com/ganesh-stem/fosvirta

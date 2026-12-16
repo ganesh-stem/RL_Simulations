@@ -9,7 +9,7 @@ Modules, one job each:
     record    - running trained agents and keeping every step for replay
     theme     - colours and sizes of the look
     scene     - the arena background (floor, glowing walls)
-    draw      - drawing robots, trails, LiDAR and goals on a panel
+    draw      - drawing rovers, their LiDAR view, tracks and goals on a panel
     animate   - writing GIF animations
     plots     - learning curves and result charts
 """
