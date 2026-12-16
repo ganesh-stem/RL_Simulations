@@ -129,4 +129,11 @@ algorithm.
 | `models/` | the best trained agent of each algorithm (`fosvirta.rl.load(path)`) |
 | `media/` | the animations: short GIF previews and full-HD MP4 videos |
 
-This product uses fosvirta, (c) The fosvirta authors. https://github.com/ganesh-stem/fosvirta
+## Acknowledgments
+
+This project is built on **[fosvirta](https://github.com/ganesh-stem/fosvirta)**, an analytics and machine-learning
+engine. The maze environment, the LiDAR ray casting and all five reinforcement-learning algorithms (DQN, Rainbow,
+PPO, A2C and SAC) come from fosvirta; this folder adds the experiment, the evaluation and the visuals.
+Documentation: [ganesh-stem.github.io/fosvirta](https://ganesh-stem.github.io/fosvirta/).
+
+This product uses fosvirta, (c) The fosvirta authors.
