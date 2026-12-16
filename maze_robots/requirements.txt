@@ -1,0 +1,5 @@
+fosvirta>=0.1.3
+numpy
+matplotlib
+pillow
+jupyter        # only for the notebook

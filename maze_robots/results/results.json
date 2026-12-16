@@ -1,0 +1,1392 @@
+{
+ "DQN": {
+  "0": [
+   {
+    "steps": 1500000,
+    "seconds": 14.95,
+    "success": 0.109375,
+    "crashed": 0.859375,
+    "timed_out": 0.03125,
+    "steps_to_goal": 148.14285714285714,
+    "episodes": 64
+   },
+   {
+    "steps": 3000000,
+    "seconds": 30.37,
+    "success": 0.125,
+    "crashed": 0.796875,
+    "timed_out": 0.078125,
+    "steps_to_goal": 124.5,
+    "episodes": 64
+   },
+   {
+    "steps": 4500000,
+    "seconds": 44.47,
+    "success": 0.15625,
+    "crashed": 0.796875,
+    "timed_out": 0.046875,
+    "steps_to_goal": 113.3,
+    "episodes": 64
+   },
+   {
+    "steps": 6000000,
+    "seconds": 57.94,
+    "success": 0.140625,
+    "crashed": 0.765625,
+    "timed_out": 0.09375,
+    "steps_to_goal": 118.0,
+    "episodes": 64
+   },
+   {
+    "steps": 7500000,
+    "seconds": 71.52,
+    "success": 0.078125,
+    "crashed": 0.90625,
+    "timed_out": 0.015625,
+    "steps_to_goal": 116.8,
+    "episodes": 64
+   },
+   {
+    "steps": 9000000,
+    "seconds": 85.13,
+    "success": 0.15625,
+    "crashed": 0.8125,
+    "timed_out": 0.03125,
+    "steps_to_goal": 121.9,
+    "episodes": 64
+   },
+   {
+    "steps": 10500000,
+    "seconds": 98.68,
+    "success": 0.0625,
+    "crashed": 0.921875,
+    "timed_out": 0.015625,
+    "steps_to_goal": 79.75,
+    "episodes": 64
+   },
+   {
+    "steps": 12000000,
+    "seconds": 112.18,
+    "success": 0.125,
+    "crashed": 0.8125,
+    "timed_out": 0.0625,
+    "steps_to_goal": 111.375,
+    "episodes": 64
+   },
+   {
+    "steps": 13500000,
+    "seconds": 125.86,
+    "success": 0.125,
+    "crashed": 0.8125,
+    "timed_out": 0.0625,
+    "steps_to_goal": 109.125,
+    "episodes": 64
+   },
+   {
+    "steps": 15000000,
+    "seconds": 144.44,
+    "success": 0.125,
+    "crashed": 0.828125,
+    "timed_out": 0.046875,
+    "steps_to_goal": 129.5,
+    "episodes": 64
+   }
+  ],
+  "1": [
+   {
+    "steps": 1500000,
+    "seconds": 22.55,
+    "success": 0.046875,
+    "crashed": 0.9375,
+    "timed_out": 0.015625,
+    "steps_to_goal": 120.66666666666667,
+    "episodes": 64
+   },
+   {
+    "steps": 3000000,
+    "seconds": 44.69,
+    "success": 0.15625,
+    "crashed": 0.8125,
+    "timed_out": 0.03125,
+    "steps_to_goal": 118.9,
+    "episodes": 64
+   },
+   {
+    "steps": 4500000,
+    "seconds": 67.23,
+    "success": 0.140625,
+    "crashed": 0.828125,
+    "timed_out": 0.03125,
+    "steps_to_goal": 98.77777777777777,
+    "episodes": 64
+   },
+   {
+    "steps": 6000000,
+    "seconds": 89.05,
+    "success": 0.171875,
+    "crashed": 0.8125,
+    "timed_out": 0.015625,
+    "steps_to_goal": 104.18181818181819,
+    "episodes": 64
+   },
+   {
+    "steps": 7500000,
+    "seconds": 107.88,
+    "success": 0.15625,
+    "crashed": 0.78125,
+    "timed_out": 0.0625,
+    "steps_to_goal": 95.2,
+    "episodes": 64
+   },
+   {
+    "steps": 9000000,
+    "seconds": 128.73,
+    "success": 0.15625,
+    "crashed": 0.765625,
+    "timed_out": 0.078125,
+    "steps_to_goal": 91.6,
+    "episodes": 64
+   },
+   {
+    "steps": 10500000,
+    "seconds": 148.57,
+    "success": 0.15625,
+    "crashed": 0.78125,
+    "timed_out": 0.0625,
+    "steps_to_goal": 82.4,
+    "episodes": 64
+   },
+   {
+    "steps": 12000000,
+    "seconds": 168.48,
+    "success": 0.109375,
+    "crashed": 0.828125,
+    "timed_out": 0.0625,
+    "steps_to_goal": 85.0,
+    "episodes": 64
+   },
+   {
+    "steps": 13500000,
+    "seconds": 188.92,
+    "success": 0.203125,
+    "crashed": 0.734375,
+    "timed_out": 0.0625,
+    "steps_to_goal": 117.3076923076923,
+    "episodes": 64
+   },
+   {
+    "steps": 15000000,
+    "seconds": 208.39,
+    "success": 0.078125,
+    "crashed": 0.875,
+    "timed_out": 0.046875,
+    "steps_to_goal": 131.2,
+    "episodes": 64
+   }
+  ],
+  "2": [
+   {
+    "steps": 1500000,
+    "seconds": 19.99,
+    "success": 0.140625,
+    "crashed": 0.8125,
+    "timed_out": 0.046875,
+    "steps_to_goal": 93.77777777777777,
+    "episodes": 64
+   },
+   {
+    "steps": 3000000,
+    "seconds": 39.87,
+    "success": 0.21875,
+    "crashed": 0.765625,
+    "timed_out": 0.015625,
+    "steps_to_goal": 113.07142857142857,
+    "episodes": 64
+   },
+   {
+    "steps": 4500000,
+    "seconds": 59.31,
+    "success": 0.1875,
+    "crashed": 0.8125,
+    "timed_out": 0.0,
+    "steps_to_goal": 112.25,
+    "episodes": 64
+   },
+   {
+    "steps": 6000000,
+    "seconds": 80.25,
+    "success": 0.1875,
+    "crashed": 0.796875,
+    "timed_out": 0.015625,
+    "steps_to_goal": 104.91666666666667,
+    "episodes": 64
+   },
+   {
+    "steps": 7500000,
+    "seconds": 99.55,
+    "success": 0.171875,
+    "crashed": 0.6875,
+    "timed_out": 0.140625,
+    "steps_to_goal": 94.0909090909091,
+    "episodes": 64
+   },
+   {
+    "steps": 9000000,
+    "seconds": 120.6,
+    "success": 0.203125,
+    "crashed": 0.703125,
+    "timed_out": 0.09375,
+    "steps_to_goal": 115.76923076923077,
+    "episodes": 64
+   },
+   {
+    "steps": 10500000,
+    "seconds": 141.19,
+    "success": 0.15625,
+    "crashed": 0.71875,
+    "timed_out": 0.125,
+    "steps_to_goal": 90.4,
+    "episodes": 64
+   },
+   {
+    "steps": 12000000,
+    "seconds": 163.8,
+    "success": 0.171875,
+    "crashed": 0.734375,
+    "timed_out": 0.09375,
+    "steps_to_goal": 107.27272727272727,
+    "episodes": 64
+   },
+   {
+    "steps": 13500000,
+    "seconds": 186.71,
+    "success": 0.15625,
+    "crashed": 0.71875,
+    "timed_out": 0.125,
+    "steps_to_goal": 107.8,
+    "episodes": 64
+   },
+   {
+    "steps": 15000000,
+    "seconds": 209.28,
+    "success": 0.203125,
+    "crashed": 0.703125,
+    "timed_out": 0.09375,
+    "steps_to_goal": 105.61538461538461,
+    "episodes": 64
+   }
+  ]
+ },
+ "Rainbow": {
+  "0": [
+   {
+    "steps": 230000,
+    "seconds": 24.41,
+    "success": 0.203125,
+    "crashed": 0.609375,
+    "timed_out": 0.1875,
+    "steps_to_goal": 115.6923076923077,
+    "episodes": 64
+   },
+   {
+    "steps": 460000,
+    "seconds": 46.16,
+    "success": 0.234375,
+    "crashed": 0.25,
+    "timed_out": 0.515625,
+    "steps_to_goal": 148.06666666666666,
+    "episodes": 64
+   },
+   {
+    "steps": 690000,
+    "seconds": 67.2,
+    "success": 0.28125,
+    "crashed": 0.46875,
+    "timed_out": 0.25,
+    "steps_to_goal": 150.38888888888889,
+    "episodes": 64
+   },
+   {
+    "steps": 920000,
+    "seconds": 88.99,
+    "success": 0.3125,
+    "crashed": 0.1875,
+    "timed_out": 0.5,
+    "steps_to_goal": 135.4,
+    "episodes": 64
+   },
+   {
+    "steps": 1150000,
+    "seconds": 110.98,
+    "success": 0.34375,
+    "crashed": 0.109375,
+    "timed_out": 0.546875,
+    "steps_to_goal": 162.22727272727272,
+    "episodes": 64
+   },
+   {
+    "steps": 1380000,
+    "seconds": 133.47,
+    "success": 0.25,
+    "crashed": 0.1875,
+    "timed_out": 0.5625,
+    "steps_to_goal": 124.5625,
+    "episodes": 64
+   },
+   {
+    "steps": 1610000,
+    "seconds": 155.82,
+    "success": 0.328125,
+    "crashed": 0.25,
+    "timed_out": 0.421875,
+    "steps_to_goal": 130.1904761904762,
+    "episodes": 64
+   },
+   {
+    "steps": 1840000,
+    "seconds": 178.09,
+    "success": 0.34375,
+    "crashed": 0.140625,
+    "timed_out": 0.515625,
+    "steps_to_goal": 145.04545454545453,
+    "episodes": 64
+   },
+   {
+    "steps": 2070000,
+    "seconds": 199.31,
+    "success": 0.25,
+    "crashed": 0.078125,
+    "timed_out": 0.671875,
+    "steps_to_goal": 133.25,
+    "episodes": 64
+   },
+   {
+    "steps": 2300000,
+    "seconds": 221.51,
+    "success": 0.328125,
+    "crashed": 0.203125,
+    "timed_out": 0.46875,
+    "steps_to_goal": 128.52380952380952,
+    "episodes": 64
+   }
+  ],
+  "1": [
+   {
+    "steps": 230000,
+    "seconds": 22.12,
+    "success": 0.15625,
+    "crashed": 0.421875,
+    "timed_out": 0.421875,
+    "steps_to_goal": 104.2,
+    "episodes": 64
+   },
+   {
+    "steps": 460000,
+    "seconds": 43.51,
+    "success": 0.171875,
+    "crashed": 0.484375,
+    "timed_out": 0.34375,
+    "steps_to_goal": 86.27272727272727,
+    "episodes": 64
+   },
+   {
+    "steps": 690000,
+    "seconds": 64.27,
+    "success": 0.265625,
+    "crashed": 0.25,
+    "timed_out": 0.484375,
+    "steps_to_goal": 124.52941176470588,
+    "episodes": 64
+   },
+   {
+    "steps": 920000,
+    "seconds": 85.81,
+    "success": 0.34375,
+    "crashed": 0.09375,
+    "timed_out": 0.5625,
+    "steps_to_goal": 136.45454545454547,
+    "episodes": 64
+   },
+   {
+    "steps": 1150000,
+    "seconds": 107.67,
+    "success": 0.25,
+    "crashed": 0.140625,
+    "timed_out": 0.609375,
+    "steps_to_goal": 109.3125,
+    "episodes": 64
+   },
+   {
+    "steps": 1380000,
+    "seconds": 129.05,
+    "success": 0.375,
+    "crashed": 0.125,
+    "timed_out": 0.5,
+    "steps_to_goal": 132.95833333333334,
+    "episodes": 64
+   },
+   {
+    "steps": 1610000,
+    "seconds": 150.99,
+    "success": 0.359375,
+    "crashed": 0.1875,
+    "timed_out": 0.453125,
+    "steps_to_goal": 144.1304347826087,
+    "episodes": 64
+   },
+   {
+    "steps": 1840000,
+    "seconds": 172.59,
+    "success": 0.265625,
+    "crashed": 0.078125,
+    "timed_out": 0.65625,
+    "steps_to_goal": 129.0,
+    "episodes": 64
+   },
+   {
+    "steps": 2070000,
+    "seconds": 194.3,
+    "success": 0.296875,
+    "crashed": 0.21875,
+    "timed_out": 0.484375,
+    "steps_to_goal": 132.89473684210526,
+    "episodes": 64
+   },
+   {
+    "steps": 2300000,
+    "seconds": 216.3,
+    "success": 0.3125,
+    "crashed": 0.125,
+    "timed_out": 0.5625,
+    "steps_to_goal": 124.3,
+    "episodes": 64
+   }
+  ],
+  "2": [
+   {
+    "steps": 230000,
+    "seconds": 21.96,
+    "success": 0.140625,
+    "crashed": 0.453125,
+    "timed_out": 0.40625,
+    "steps_to_goal": 160.22222222222223,
+    "episodes": 64
+   },
+   {
+    "steps": 460000,
+    "seconds": 43.55,
+    "success": 0.1875,
+    "crashed": 0.390625,
+    "timed_out": 0.421875,
+    "steps_to_goal": 123.41666666666667,
+    "episodes": 64
+   },
+   {
+    "steps": 690000,
+    "seconds": 65.17,
+    "success": 0.25,
+    "crashed": 0.21875,
+    "timed_out": 0.53125,
+    "steps_to_goal": 130.6875,
+    "episodes": 64
+   },
+   {
+    "steps": 920000,
+    "seconds": 86.29,
+    "success": 0.296875,
+    "crashed": 0.234375,
+    "timed_out": 0.46875,
+    "steps_to_goal": 168.05263157894737,
+    "episodes": 64
+   },
+   {
+    "steps": 1150000,
+    "seconds": 107.15,
+    "success": 0.28125,
+    "crashed": 0.109375,
+    "timed_out": 0.609375,
+    "steps_to_goal": 138.44444444444446,
+    "episodes": 64
+   },
+   {
+    "steps": 1380000,
+    "seconds": 128.3,
+    "success": 0.21875,
+    "crashed": 0.140625,
+    "timed_out": 0.640625,
+    "steps_to_goal": 156.78571428571428,
+    "episodes": 64
+   },
+   {
+    "steps": 1610000,
+    "seconds": 149.3,
+    "success": 0.34375,
+    "crashed": 0.125,
+    "timed_out": 0.53125,
+    "steps_to_goal": 163.54545454545453,
+    "episodes": 64
+   },
+   {
+    "steps": 1840000,
+    "seconds": 171.14,
+    "success": 0.375,
+    "crashed": 0.15625,
+    "timed_out": 0.46875,
+    "steps_to_goal": 154.83333333333334,
+    "episodes": 64
+   },
+   {
+    "steps": 2070000,
+    "seconds": 193.03,
+    "success": 0.421875,
+    "crashed": 0.25,
+    "timed_out": 0.328125,
+    "steps_to_goal": 175.07407407407408,
+    "episodes": 64
+   },
+   {
+    "steps": 2300000,
+    "seconds": 215.16,
+    "success": 0.328125,
+    "crashed": 0.125,
+    "timed_out": 0.546875,
+    "steps_to_goal": 167.0,
+    "episodes": 64
+   }
+  ]
+ },
+ "PPO": {
+  "0": [
+   {
+    "steps": 600000,
+    "seconds": 21.0,
+    "success": 0.25,
+    "crashed": 0.25,
+    "timed_out": 0.5,
+    "steps_to_goal": 149.5,
+    "episodes": 64
+   },
+   {
+    "steps": 1200000,
+    "seconds": 43.46,
+    "success": 0.265625,
+    "crashed": 0.3125,
+    "timed_out": 0.421875,
+    "steps_to_goal": 159.52941176470588,
+    "episodes": 64
+   },
+   {
+    "steps": 1800000,
+    "seconds": 64.71,
+    "success": 0.296875,
+    "crashed": 0.15625,
+    "timed_out": 0.546875,
+    "steps_to_goal": 168.57894736842104,
+    "episodes": 64
+   },
+   {
+    "steps": 2400000,
+    "seconds": 87.16,
+    "success": 0.3125,
+    "crashed": 0.21875,
+    "timed_out": 0.46875,
+    "steps_to_goal": 154.65,
+    "episodes": 64
+   },
+   {
+    "steps": 3000000,
+    "seconds": 109.72,
+    "success": 0.234375,
+    "crashed": 0.375,
+    "timed_out": 0.390625,
+    "steps_to_goal": 167.13333333333333,
+    "episodes": 64
+   },
+   {
+    "steps": 3600000,
+    "seconds": 132.37,
+    "success": 0.21875,
+    "crashed": 0.21875,
+    "timed_out": 0.5625,
+    "steps_to_goal": 169.14285714285714,
+    "episodes": 64
+   },
+   {
+    "steps": 4200000,
+    "seconds": 154.72,
+    "success": 0.359375,
+    "crashed": 0.40625,
+    "timed_out": 0.234375,
+    "steps_to_goal": 199.69565217391303,
+    "episodes": 64
+   },
+   {
+    "steps": 4800000,
+    "seconds": 175.76,
+    "success": 0.328125,
+    "crashed": 0.265625,
+    "timed_out": 0.40625,
+    "steps_to_goal": 156.71428571428572,
+    "episodes": 64
+   },
+   {
+    "steps": 5400000,
+    "seconds": 197.33,
+    "success": 0.359375,
+    "crashed": 0.390625,
+    "timed_out": 0.25,
+    "steps_to_goal": 153.04347826086956,
+    "episodes": 64
+   },
+   {
+    "steps": 6000000,
+    "seconds": 218.75,
+    "success": 0.25,
+    "crashed": 0.390625,
+    "timed_out": 0.359375,
+    "steps_to_goal": 147.0,
+    "episodes": 64
+   }
+  ],
+  "1": [
+   {
+    "steps": 600000,
+    "seconds": 22.05,
+    "success": 0.1875,
+    "crashed": 0.28125,
+    "timed_out": 0.53125,
+    "steps_to_goal": 112.25,
+    "episodes": 64
+   },
+   {
+    "steps": 1200000,
+    "seconds": 43.87,
+    "success": 0.25,
+    "crashed": 0.28125,
+    "timed_out": 0.46875,
+    "steps_to_goal": 153.375,
+    "episodes": 64
+   },
+   {
+    "steps": 1800000,
+    "seconds": 65.14,
+    "success": 0.25,
+    "crashed": 0.25,
+    "timed_out": 0.5,
+    "steps_to_goal": 140.5,
+    "episodes": 64
+   },
+   {
+    "steps": 2400000,
+    "seconds": 86.59,
+    "success": 0.328125,
+    "crashed": 0.1875,
+    "timed_out": 0.484375,
+    "steps_to_goal": 156.57142857142858,
+    "episodes": 64
+   },
+   {
+    "steps": 3000000,
+    "seconds": 107.95,
+    "success": 0.25,
+    "crashed": 0.21875,
+    "timed_out": 0.53125,
+    "steps_to_goal": 157.3125,
+    "episodes": 64
+   },
+   {
+    "steps": 3600000,
+    "seconds": 128.57,
+    "success": 0.265625,
+    "crashed": 0.375,
+    "timed_out": 0.359375,
+    "steps_to_goal": 129.52941176470588,
+    "episodes": 64
+   },
+   {
+    "steps": 4200000,
+    "seconds": 149.73,
+    "success": 0.296875,
+    "crashed": 0.15625,
+    "timed_out": 0.546875,
+    "steps_to_goal": 155.57894736842104,
+    "episodes": 64
+   },
+   {
+    "steps": 4800000,
+    "seconds": 170.93,
+    "success": 0.265625,
+    "crashed": 0.296875,
+    "timed_out": 0.4375,
+    "steps_to_goal": 165.58823529411765,
+    "episodes": 64
+   },
+   {
+    "steps": 5400000,
+    "seconds": 192.26,
+    "success": 0.359375,
+    "crashed": 0.15625,
+    "timed_out": 0.484375,
+    "steps_to_goal": 167.82608695652175,
+    "episodes": 64
+   },
+   {
+    "steps": 6000000,
+    "seconds": 213.56,
+    "success": 0.34375,
+    "crashed": 0.15625,
+    "timed_out": 0.5,
+    "steps_to_goal": 177.5,
+    "episodes": 64
+   }
+  ],
+  "2": [
+   {
+    "steps": 600000,
+    "seconds": 22.58,
+    "success": 0.3125,
+    "crashed": 0.28125,
+    "timed_out": 0.40625,
+    "steps_to_goal": 150.05,
+    "episodes": 64
+   },
+   {
+    "steps": 1200000,
+    "seconds": 45.73,
+    "success": 0.265625,
+    "crashed": 0.25,
+    "timed_out": 0.484375,
+    "steps_to_goal": 140.7058823529412,
+    "episodes": 64
+   },
+   {
+    "steps": 1800000,
+    "seconds": 66.38,
+    "success": 0.3125,
+    "crashed": 0.3125,
+    "timed_out": 0.375,
+    "steps_to_goal": 142.55,
+    "episodes": 64
+   },
+   {
+    "steps": 2400000,
+    "seconds": 88.56,
+    "success": 0.234375,
+    "crashed": 0.296875,
+    "timed_out": 0.46875,
+    "steps_to_goal": 102.86666666666666,
+    "episodes": 64
+   },
+   {
+    "steps": 3000000,
+    "seconds": 109.45,
+    "success": 0.28125,
+    "crashed": 0.328125,
+    "timed_out": 0.390625,
+    "steps_to_goal": 159.61111111111111,
+    "episodes": 64
+   },
+   {
+    "steps": 3600000,
+    "seconds": 130.68,
+    "success": 0.34375,
+    "crashed": 0.296875,
+    "timed_out": 0.359375,
+    "steps_to_goal": 142.4090909090909,
+    "episodes": 64
+   },
+   {
+    "steps": 4200000,
+    "seconds": 151.97,
+    "success": 0.328125,
+    "crashed": 0.1875,
+    "timed_out": 0.484375,
+    "steps_to_goal": 153.04761904761904,
+    "episodes": 64
+   },
+   {
+    "steps": 4800000,
+    "seconds": 172.61,
+    "success": 0.25,
+    "crashed": 0.25,
+    "timed_out": 0.5,
+    "steps_to_goal": 114.0625,
+    "episodes": 64
+   },
+   {
+    "steps": 5400000,
+    "seconds": 193.78,
+    "success": 0.25,
+    "crashed": 0.34375,
+    "timed_out": 0.40625,
+    "steps_to_goal": 118.0,
+    "episodes": 64
+   },
+   {
+    "steps": 6000000,
+    "seconds": 215.7,
+    "success": 0.328125,
+    "crashed": 0.171875,
+    "timed_out": 0.5,
+    "steps_to_goal": 150.28571428571428,
+    "episodes": 64
+   }
+  ]
+ },
+ "A2C": {
+  "0": [
+   {
+    "steps": 2300000,
+    "seconds": 20.93,
+    "success": 0.078125,
+    "crashed": 0.625,
+    "timed_out": 0.296875,
+    "steps_to_goal": 120.0,
+    "episodes": 64
+   },
+   {
+    "steps": 4600000,
+    "seconds": 43.3,
+    "success": 0.078125,
+    "crashed": 0.515625,
+    "timed_out": 0.40625,
+    "steps_to_goal": 131.2,
+    "episodes": 64
+   },
+   {
+    "steps": 6900000,
+    "seconds": 66.88,
+    "success": 0.109375,
+    "crashed": 0.453125,
+    "timed_out": 0.4375,
+    "steps_to_goal": 110.71428571428571,
+    "episodes": 64
+   },
+   {
+    "steps": 9200000,
+    "seconds": 90.79,
+    "success": 0.0625,
+    "crashed": 0.296875,
+    "timed_out": 0.640625,
+    "steps_to_goal": 91.25,
+    "episodes": 64
+   },
+   {
+    "steps": 11500000,
+    "seconds": 114.72,
+    "success": 0.140625,
+    "crashed": 0.4375,
+    "timed_out": 0.421875,
+    "steps_to_goal": 140.33333333333334,
+    "episodes": 64
+   },
+   {
+    "steps": 13800000,
+    "seconds": 139.57,
+    "success": 0.1875,
+    "crashed": 0.546875,
+    "timed_out": 0.265625,
+    "steps_to_goal": 102.08333333333333,
+    "episodes": 64
+   },
+   {
+    "steps": 16100000,
+    "seconds": 165.63,
+    "success": 0.140625,
+    "crashed": 0.453125,
+    "timed_out": 0.40625,
+    "steps_to_goal": 90.33333333333333,
+    "episodes": 64
+   },
+   {
+    "steps": 18400000,
+    "seconds": 192.3,
+    "success": 0.015625,
+    "crashed": 0.40625,
+    "timed_out": 0.578125,
+    "steps_to_goal": 58.0,
+    "episodes": 64
+   },
+   {
+    "steps": 20700000,
+    "seconds": 218.93,
+    "success": 0.0625,
+    "crashed": 0.859375,
+    "timed_out": 0.078125,
+    "steps_to_goal": 83.5,
+    "episodes": 64
+   },
+   {
+    "steps": 23000000,
+    "seconds": 245.9,
+    "success": 0.0625,
+    "crashed": 0.28125,
+    "timed_out": 0.65625,
+    "steps_to_goal": 91.75,
+    "episodes": 64
+   }
+  ],
+  "1": [
+   {
+    "steps": 2300000,
+    "seconds": 21.51,
+    "success": 0.1875,
+    "crashed": 0.390625,
+    "timed_out": 0.421875,
+    "steps_to_goal": 96.25,
+    "episodes": 64
+   },
+   {
+    "steps": 4600000,
+    "seconds": 43.91,
+    "success": 0.140625,
+    "crashed": 0.625,
+    "timed_out": 0.234375,
+    "steps_to_goal": 97.11111111111111,
+    "episodes": 64
+   },
+   {
+    "steps": 6900000,
+    "seconds": 67.74,
+    "success": 0.0625,
+    "crashed": 0.34375,
+    "timed_out": 0.59375,
+    "steps_to_goal": 72.75,
+    "episodes": 64
+   },
+   {
+    "steps": 9200000,
+    "seconds": 90.82,
+    "success": 0.046875,
+    "crashed": 0.515625,
+    "timed_out": 0.4375,
+    "steps_to_goal": 85.33333333333333,
+    "episodes": 64
+   },
+   {
+    "steps": 11500000,
+    "seconds": 114.45,
+    "success": 0.125,
+    "crashed": 0.40625,
+    "timed_out": 0.46875,
+    "steps_to_goal": 97.75,
+    "episodes": 64
+   },
+   {
+    "steps": 13800000,
+    "seconds": 137.5,
+    "success": 0.109375,
+    "crashed": 0.46875,
+    "timed_out": 0.421875,
+    "steps_to_goal": 87.57142857142857,
+    "episodes": 64
+   },
+   {
+    "steps": 16100000,
+    "seconds": 162.41,
+    "success": 0.0625,
+    "crashed": 0.25,
+    "timed_out": 0.6875,
+    "steps_to_goal": 76.25,
+    "episodes": 64
+   },
+   {
+    "steps": 18400000,
+    "seconds": 189.15,
+    "success": 0.046875,
+    "crashed": 0.203125,
+    "timed_out": 0.75,
+    "steps_to_goal": 58.666666666666664,
+    "episodes": 64
+   },
+   {
+    "steps": 20700000,
+    "seconds": 220.08,
+    "success": 0.1875,
+    "crashed": 0.453125,
+    "timed_out": 0.359375,
+    "steps_to_goal": 131.75,
+    "episodes": 64
+   },
+   {
+    "steps": 23000000,
+    "seconds": 248.44,
+    "success": 0.203125,
+    "crashed": 0.5,
+    "timed_out": 0.296875,
+    "steps_to_goal": 137.46153846153845,
+    "episodes": 64
+   }
+  ],
+  "2": [
+   {
+    "steps": 2300000,
+    "seconds": 23.57,
+    "success": 0.203125,
+    "crashed": 0.4375,
+    "timed_out": 0.359375,
+    "steps_to_goal": 124.38461538461539,
+    "episodes": 64
+   },
+   {
+    "steps": 4600000,
+    "seconds": 49.56,
+    "success": 0.109375,
+    "crashed": 0.546875,
+    "timed_out": 0.34375,
+    "steps_to_goal": 83.57142857142857,
+    "episodes": 64
+   },
+   {
+    "steps": 6900000,
+    "seconds": 74.18,
+    "success": 0.109375,
+    "crashed": 0.453125,
+    "timed_out": 0.4375,
+    "steps_to_goal": 70.85714285714286,
+    "episodes": 64
+   },
+   {
+    "steps": 9200000,
+    "seconds": 98.51,
+    "success": 0.1875,
+    "crashed": 0.359375,
+    "timed_out": 0.453125,
+    "steps_to_goal": 126.0,
+    "episodes": 64
+   },
+   {
+    "steps": 11500000,
+    "seconds": 126.35,
+    "success": 0.140625,
+    "crashed": 0.40625,
+    "timed_out": 0.453125,
+    "steps_to_goal": 110.0,
+    "episodes": 64
+   },
+   {
+    "steps": 13800000,
+    "seconds": 151.78,
+    "success": 0.1875,
+    "crashed": 0.484375,
+    "timed_out": 0.328125,
+    "steps_to_goal": 132.25,
+    "episodes": 64
+   },
+   {
+    "steps": 16100000,
+    "seconds": 178.18,
+    "success": 0.125,
+    "crashed": 0.578125,
+    "timed_out": 0.296875,
+    "steps_to_goal": 88.375,
+    "episodes": 64
+   },
+   {
+    "steps": 18400000,
+    "seconds": 204.7,
+    "success": 0.15625,
+    "crashed": 0.359375,
+    "timed_out": 0.484375,
+    "steps_to_goal": 100.4,
+    "episodes": 64
+   },
+   {
+    "steps": 20700000,
+    "seconds": 232.88,
+    "success": 0.140625,
+    "crashed": 0.625,
+    "timed_out": 0.234375,
+    "steps_to_goal": 104.22222222222223,
+    "episodes": 64
+   },
+   {
+    "steps": 23000000,
+    "seconds": 261.69,
+    "success": 0.140625,
+    "crashed": 0.5,
+    "timed_out": 0.359375,
+    "steps_to_goal": 130.0,
+    "episodes": 64
+   }
+  ]
+ },
+ "SAC": {
+  "0": [
+   {
+    "steps": 30000,
+    "seconds": 20.88,
+    "success": 0.140625,
+    "crashed": 0.578125,
+    "timed_out": 0.28125,
+    "steps_to_goal": 247.88888888888889,
+    "episodes": 64
+   },
+   {
+    "steps": 60000,
+    "seconds": 41.54,
+    "success": 0.171875,
+    "crashed": 0.46875,
+    "timed_out": 0.359375,
+    "steps_to_goal": 183.27272727272728,
+    "episodes": 64
+   },
+   {
+    "steps": 90000,
+    "seconds": 65.34,
+    "success": 0.078125,
+    "crashed": 0.625,
+    "timed_out": 0.296875,
+    "steps_to_goal": 80.6,
+    "episodes": 64
+   },
+   {
+    "steps": 120000,
+    "seconds": 86.8,
+    "success": 0.125,
+    "crashed": 0.53125,
+    "timed_out": 0.34375,
+    "steps_to_goal": 124.375,
+    "episodes": 64
+   },
+   {
+    "steps": 150000,
+    "seconds": 109.62,
+    "success": 0.15625,
+    "crashed": 0.65625,
+    "timed_out": 0.1875,
+    "steps_to_goal": 157.6,
+    "episodes": 64
+   },
+   {
+    "steps": 180000,
+    "seconds": 138.86,
+    "success": 0.09375,
+    "crashed": 0.75,
+    "timed_out": 0.15625,
+    "steps_to_goal": 139.16666666666666,
+    "episodes": 64
+   },
+   {
+    "steps": 210000,
+    "seconds": 160.81,
+    "success": 0.109375,
+    "crashed": 0.84375,
+    "timed_out": 0.046875,
+    "steps_to_goal": 88.28571428571429,
+    "episodes": 64
+   },
+   {
+    "steps": 240000,
+    "seconds": 181.18,
+    "success": 0.15625,
+    "crashed": 0.8125,
+    "timed_out": 0.03125,
+    "steps_to_goal": 88.0,
+    "episodes": 64
+   },
+   {
+    "steps": 270000,
+    "seconds": 200.39,
+    "success": 0.15625,
+    "crashed": 0.515625,
+    "timed_out": 0.328125,
+    "steps_to_goal": 105.9,
+    "episodes": 64
+   },
+   {
+    "steps": 300000,
+    "seconds": 220.81,
+    "success": 0.1875,
+    "crashed": 0.546875,
+    "timed_out": 0.265625,
+    "steps_to_goal": 113.5,
+    "episodes": 64
+   }
+  ],
+  "1": [
+   {
+    "steps": 30000,
+    "seconds": 19.03,
+    "success": 0.125,
+    "crashed": 0.828125,
+    "timed_out": 0.046875,
+    "steps_to_goal": 169.25,
+    "episodes": 64
+   },
+   {
+    "steps": 60000,
+    "seconds": 38.85,
+    "success": 0.046875,
+    "crashed": 0.9375,
+    "timed_out": 0.015625,
+    "steps_to_goal": 71.66666666666667,
+    "episodes": 64
+   },
+   {
+    "steps": 90000,
+    "seconds": 62.43,
+    "success": 0.203125,
+    "crashed": 0.671875,
+    "timed_out": 0.125,
+    "steps_to_goal": 136.6153846153846,
+    "episodes": 64
+   },
+   {
+    "steps": 120000,
+    "seconds": 82.73,
+    "success": 0.046875,
+    "crashed": 0.859375,
+    "timed_out": 0.09375,
+    "steps_to_goal": 80.66666666666667,
+    "episodes": 64
+   },
+   {
+    "steps": 150000,
+    "seconds": 105.72,
+    "success": 0.140625,
+    "crashed": 0.75,
+    "timed_out": 0.109375,
+    "steps_to_goal": 136.44444444444446,
+    "episodes": 64
+   },
+   {
+    "steps": 180000,
+    "seconds": 127.14,
+    "success": 0.203125,
+    "crashed": 0.59375,
+    "timed_out": 0.203125,
+    "steps_to_goal": 114.6923076923077,
+    "episodes": 64
+   },
+   {
+    "steps": 210000,
+    "seconds": 147.04,
+    "success": 0.078125,
+    "crashed": 0.703125,
+    "timed_out": 0.21875,
+    "steps_to_goal": 84.6,
+    "episodes": 64
+   },
+   {
+    "steps": 240000,
+    "seconds": 169.12,
+    "success": 0.140625,
+    "crashed": 0.75,
+    "timed_out": 0.109375,
+    "steps_to_goal": 76.11111111111111,
+    "episodes": 64
+   },
+   {
+    "steps": 270000,
+    "seconds": 190.55,
+    "success": 0.046875,
+    "crashed": 0.828125,
+    "timed_out": 0.125,
+    "steps_to_goal": 75.0,
+    "episodes": 64
+   },
+   {
+    "steps": 300000,
+    "seconds": 212.59,
+    "success": 0.140625,
+    "crashed": 0.75,
+    "timed_out": 0.109375,
+    "steps_to_goal": 80.88888888888889,
+    "episodes": 64
+   }
+  ],
+  "2": [
+   {
+    "steps": 30000,
+    "seconds": 21.75,
+    "success": 0.078125,
+    "crashed": 0.890625,
+    "timed_out": 0.03125,
+    "steps_to_goal": 110.0,
+    "episodes": 64
+   },
+   {
+    "steps": 60000,
+    "seconds": 41.37,
+    "success": 0.046875,
+    "crashed": 0.921875,
+    "timed_out": 0.03125,
+    "steps_to_goal": 112.33333333333333,
+    "episodes": 64
+   },
+   {
+    "steps": 90000,
+    "seconds": 65.46,
+    "success": 0.015625,
+    "crashed": 0.84375,
+    "timed_out": 0.140625,
+    "steps_to_goal": 53.0,
+    "episodes": 64
+   },
+   {
+    "steps": 120000,
+    "seconds": 87.51,
+    "success": 0.0,
+    "crashed": 0.765625,
+    "timed_out": 0.234375,
+    "steps_to_goal": null,
+    "episodes": 64
+   },
+   {
+    "steps": 150000,
+    "seconds": 108.94,
+    "success": 0.0625,
+    "crashed": 0.796875,
+    "timed_out": 0.140625,
+    "steps_to_goal": 95.25,
+    "episodes": 64
+   },
+   {
+    "steps": 180000,
+    "seconds": 132.04,
+    "success": 0.0625,
+    "crashed": 0.59375,
+    "timed_out": 0.34375,
+    "steps_to_goal": 72.5,
+    "episodes": 64
+   },
+   {
+    "steps": 210000,
+    "seconds": 154.44,
+    "success": 0.09375,
+    "crashed": 0.84375,
+    "timed_out": 0.0625,
+    "steps_to_goal": 68.16666666666667,
+    "episodes": 64
+   },
+   {
+    "steps": 240000,
+    "seconds": 176.96,
+    "success": 0.125,
+    "crashed": 0.734375,
+    "timed_out": 0.140625,
+    "steps_to_goal": 107.25,
+    "episodes": 64
+   },
+   {
+    "steps": 270000,
+    "seconds": 201.64,
+    "success": 0.109375,
+    "crashed": 0.625,
+    "timed_out": 0.265625,
+    "steps_to_goal": 95.42857142857143,
+    "episodes": 64
+   },
+   {
+    "steps": 300000,
+    "seconds": 223.62,
+    "success": 0.140625,
+    "crashed": 0.53125,
+    "timed_out": 0.328125,
+    "steps_to_goal": 92.55555555555556,
+    "episodes": 64
+   }
+  ]
+ }
+}
