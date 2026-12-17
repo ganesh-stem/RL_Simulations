@@ -1,0 +1,358 @@
+{
+ "training": {
+  "0": [
+   {
+    "steps": 250080,
+    "seconds": 4.99,
+    "captured": 0.625,
+    "seconds_to_capture": 9.859375,
+    "episodes": 256
+   },
+   {
+    "steps": 500064,
+    "seconds": 9.95,
+    "captured": 0.7265625,
+    "seconds_to_capture": 10.1252688172043,
+    "episodes": 256
+   },
+   {
+    "steps": 750048,
+    "seconds": 14.97,
+    "captured": 0.984375,
+    "seconds_to_capture": 8.903968253968255,
+    "episodes": 256
+   },
+   {
+    "steps": 1000032,
+    "seconds": 19.96,
+    "captured": 0.9921875,
+    "seconds_to_capture": 8.628740157480316,
+    "episodes": 256
+   },
+   {
+    "steps": 1250016,
+    "seconds": 24.91,
+    "captured": 0.9765625,
+    "seconds_to_capture": 6.82,
+    "episodes": 256
+   },
+   {
+    "steps": 1500000,
+    "seconds": 30.16,
+    "captured": 0.99609375,
+    "seconds_to_capture": 6.907058823529413,
+    "episodes": 256
+   },
+   {
+    "steps": 1750080,
+    "seconds": 35.23,
+    "captured": 0.984375,
+    "seconds_to_capture": 6.655158730158731,
+    "episodes": 256
+   },
+   {
+    "steps": 2000064,
+    "seconds": 40.2,
+    "captured": 0.984375,
+    "seconds_to_capture": 6.792857142857144,
+    "episodes": 256
+   },
+   {
+    "steps": 2250048,
+    "seconds": 45.6,
+    "captured": 0.984375,
+    "seconds_to_capture": 6.814285714285714,
+    "episodes": 256
+   },
+   {
+    "steps": 2500032,
+    "seconds": 50.72,
+    "captured": 0.98828125,
+    "seconds_to_capture": 6.912252964426878,
+    "episodes": 256
+   },
+   {
+    "steps": 2750016,
+    "seconds": 55.92,
+    "captured": 0.98046875,
+    "seconds_to_capture": 6.598406374501993,
+    "episodes": 256
+   },
+   {
+    "steps": 3000000,
+    "seconds": 61.19,
+    "captured": 0.9921875,
+    "seconds_to_capture": 6.546850393700787,
+    "episodes": 256
+   },
+   {
+    "steps": 3250080,
+    "seconds": 66.13,
+    "captured": 0.98828125,
+    "seconds_to_capture": 6.611462450592886,
+    "episodes": 256
+   },
+   {
+    "steps": 3500064,
+    "seconds": 71.21,
+    "captured": 0.9921875,
+    "seconds_to_capture": 6.539370078740157,
+    "episodes": 256
+   },
+   {
+    "steps": 3750048,
+    "seconds": 76.41,
+    "captured": 0.98828125,
+    "seconds_to_capture": 6.557312252964427,
+    "episodes": 256
+   },
+   {
+    "steps": 4000032,
+    "seconds": 81.51,
+    "captured": 0.9921875,
+    "seconds_to_capture": 6.512204724409449,
+    "episodes": 256
+   }
+  ],
+  "1": [
+   {
+    "steps": 250080,
+    "seconds": 4.71,
+    "captured": 0.0390625,
+    "seconds_to_capture": 9.670000000000002,
+    "episodes": 256
+   },
+   {
+    "steps": 500064,
+    "seconds": 9.52,
+    "captured": 0.98828125,
+    "seconds_to_capture": 8.001581027667985,
+    "episodes": 256
+   },
+   {
+    "steps": 750048,
+    "seconds": 14.48,
+    "captured": 0.984375,
+    "seconds_to_capture": 7.938888888888889,
+    "episodes": 256
+   },
+   {
+    "steps": 1000032,
+    "seconds": 19.36,
+    "captured": 0.984375,
+    "seconds_to_capture": 7.736507936507937,
+    "episodes": 256
+   },
+   {
+    "steps": 1250016,
+    "seconds": 24.37,
+    "captured": 0.98828125,
+    "seconds_to_capture": 7.136363636363637,
+    "episodes": 256
+   },
+   {
+    "steps": 1500000,
+    "seconds": 29.51,
+    "captured": 0.97265625,
+    "seconds_to_capture": 6.930120481927711,
+    "episodes": 256
+   },
+   {
+    "steps": 1750080,
+    "seconds": 34.56,
+    "captured": 0.9921875,
+    "seconds_to_capture": 6.692913385826772,
+    "episodes": 256
+   },
+   {
+    "steps": 2000064,
+    "seconds": 39.74,
+    "captured": 0.9921875,
+    "seconds_to_capture": 6.935433070866143,
+    "episodes": 256
+   },
+   {
+    "steps": 2250048,
+    "seconds": 45.13,
+    "captured": 0.98828125,
+    "seconds_to_capture": 6.930434782608696,
+    "episodes": 256
+   },
+   {
+    "steps": 2500032,
+    "seconds": 50.33,
+    "captured": 0.98046875,
+    "seconds_to_capture": 6.802390438247013,
+    "episodes": 256
+   },
+   {
+    "steps": 2750016,
+    "seconds": 55.46,
+    "captured": 0.9921875,
+    "seconds_to_capture": 6.517716535433071,
+    "episodes": 256
+   },
+   {
+    "steps": 3000000,
+    "seconds": 60.64,
+    "captured": 0.984375,
+    "seconds_to_capture": 6.736111111111112,
+    "episodes": 256
+   },
+   {
+    "steps": 3250080,
+    "seconds": 65.54,
+    "captured": 0.9765625,
+    "seconds_to_capture": 6.604800000000001,
+    "episodes": 256
+   },
+   {
+    "steps": 3500064,
+    "seconds": 70.55,
+    "captured": 0.98828125,
+    "seconds_to_capture": 6.844664031620553,
+    "episodes": 256
+   },
+   {
+    "steps": 3750048,
+    "seconds": 75.67,
+    "captured": 0.99609375,
+    "seconds_to_capture": 6.517647058823529,
+    "episodes": 256
+   },
+   {
+    "steps": 4000032,
+    "seconds": 80.65,
+    "captured": 0.9921875,
+    "seconds_to_capture": 6.48228346456693,
+    "episodes": 256
+   }
+  ],
+  "2": [
+   {
+    "steps": 250080,
+    "seconds": 4.79,
+    "captured": 0.44140625,
+    "seconds_to_capture": 12.205309734513275,
+    "episodes": 256
+   },
+   {
+    "steps": 500064,
+    "seconds": 9.56,
+    "captured": 0.44921875,
+    "seconds_to_capture": 9.669565217391305,
+    "episodes": 256
+   },
+   {
+    "steps": 750048,
+    "seconds": 14.62,
+    "captured": 0.94140625,
+    "seconds_to_capture": 8.237759336099584,
+    "episodes": 256
+   },
+   {
+    "steps": 1000032,
+    "seconds": 19.65,
+    "captured": 0.94921875,
+    "seconds_to_capture": 7.583127572016462,
+    "episodes": 256
+   },
+   {
+    "steps": 1250016,
+    "seconds": 24.53,
+    "captured": 0.9921875,
+    "seconds_to_capture": 7.403543307086615,
+    "episodes": 256
+   },
+   {
+    "steps": 1500000,
+    "seconds": 29.59,
+    "captured": 0.98046875,
+    "seconds_to_capture": 7.000398406374503,
+    "episodes": 256
+   },
+   {
+    "steps": 1750080,
+    "seconds": 34.55,
+    "captured": 0.9921875,
+    "seconds_to_capture": 7.126771653543307,
+    "episodes": 256
+   },
+   {
+    "steps": 2000064,
+    "seconds": 39.37,
+    "captured": 0.9453125,
+    "seconds_to_capture": 6.9491735537190085,
+    "episodes": 256
+   },
+   {
+    "steps": 2250048,
+    "seconds": 44.46,
+    "captured": 0.984375,
+    "seconds_to_capture": 6.704761904761906,
+    "episodes": 256
+   },
+   {
+    "steps": 2500032,
+    "seconds": 49.47,
+    "captured": 0.9921875,
+    "seconds_to_capture": 6.687007874015748,
+    "episodes": 256
+   },
+   {
+    "steps": 2750016,
+    "seconds": 54.6,
+    "captured": 0.9921875,
+    "seconds_to_capture": 6.6200787401574805,
+    "episodes": 256
+   },
+   {
+    "steps": 3000000,
+    "seconds": 60.01,
+    "captured": 0.9921875,
+    "seconds_to_capture": 6.359055118110237,
+    "episodes": 256
+   },
+   {
+    "steps": 3250080,
+    "seconds": 64.96,
+    "captured": 0.97265625,
+    "seconds_to_capture": 6.773493975903614,
+    "episodes": 256
+   },
+   {
+    "steps": 3500064,
+    "seconds": 69.93,
+    "captured": 0.984375,
+    "seconds_to_capture": 6.440079365079365,
+    "episodes": 256
+   },
+   {
+    "steps": 3750048,
+    "seconds": 75.06,
+    "captured": 0.984375,
+    "seconds_to_capture": 6.310714285714286,
+    "episodes": 256
+   },
+   {
+    "steps": 4000032,
+    "seconds": 80.28,
+    "captured": 0.99609375,
+    "seconds_to_capture": 6.585490196078432,
+    "episodes": 256
+   }
+  ]
+ },
+ "final": {
+  "Naive team": {
+   "captured": 0.3740234375,
+   "seconds_to_capture": 6.167101827676241,
+   "episodes": 1024
+  },
+  "Learned team (PPO)": {
+   "captured": 0.9892578125,
+   "seconds_to_capture": 6.394175715695953,
+   "episodes": 1024
+  }
+ }
+}
