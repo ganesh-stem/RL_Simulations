@@ -96,5 +96,5 @@ class Panel:
             txt.set_text(f"+{beyond}" if beyond else "")
             txt.set_visible(beyond > 0)
         m, s = divmod(int(frame.t), 60)
-        self.hud.set_text(f"{m:02d}:{s:02d}    {frame.pattern}\n"
-                          f"waiting now {frame.waiting:3d}    average wait {frame.mean_wait:4.1f} s per car")
+        self.hud.set_text(f"{m:02d}:{s:02d}    {frame.pattern.capitalize()}\n"
+                          f"Waiting now {frame.waiting:3d}    Average wait {frame.mean_wait:4.1f} s per car")

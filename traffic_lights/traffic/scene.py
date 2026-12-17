@@ -1,4 +1,5 @@
-"""The still parts of the isometric intersection: ground, roads and stop lines, lit buildings, a small park.
+"""The still parts of the isometric intersection: ground, roads and stop lines, lit buildings, a
+parking lot.
 
 World layout: the junction is the square [-1, 1] x [-1, 1]; each road is two lanes wide; VIEW cells of each arm are
 drawn. Layers (zorder): ground 0-2, the far buildings 3, far cars 4, the near buildings 5, near cars and lights 6+."""
@@ -14,9 +15,10 @@ SIDEWALK = "#1a2436"
 ASPHALT = "#151b27"
 MARKING = "#c9d4e6"
 YELLOW_LINE = "#d9a441"
-GRASS = "#10261f"
-TREE = "#1f6b4a"
-TREE_DARK = "#154a33"
+LOT = "#1b2232"
+LOT_LINE = "#56627a"
+PARKED = ["#7a8597", "#5b3a4a", "#3d4f6e", "#8c7a5b", "#4a5a52", "#a3a9b5"]
+LAMP = "#ffd58a"
 BUILDING = ["#2b3a5c", "#33446b", "#27344f", "#3a4a70"]
 WINDOW_ON = "#ffd58a"
 WINDOW_OFF = "#1c2740"
@@ -75,7 +77,7 @@ def _building(ax, x0, y0, x1, y1, h, color, rng, zorder):
 
 def buildings(ax, seed=3):
     """Blocks on the north-west, north-east and south-east corners (far, so they never hide the near roads); a
-    park with trees on the south-west corner."""
+    parking lot on the south-west corner."""
     rng = np.random.default_rng(seed)
     V = VIEW
     lots = {
@@ -88,15 +90,36 @@ def buildings(ax, seed=3):
             h = rng.uniform(2.0, 4.5) if corner == "ne" else rng.uniform(1.6, 3.6)
             color = BUILDING[rng.integers(0, len(BUILDING))]
             _building(ax, x0, y0, min(x1, V), min(y1, V), h, color, rng, FAR if corner == "ne" else NEAR)
-    # the park
-    _quad(ax, [-V, -2.0, -2.0, -V], [-V, -V, -2.0, -2.0], GRASS, zorder=0.6)
-    for _ in range(14):
-        x, y = rng.uniform(-V + 1, -3.2, 2)
-        c = iso.project(x, y, 0.0)
-        ax.add_patch(Polygon(c + np.array([[-0.05, 0], [0.05, 0], [0.05, 0.6], [-0.05, 0.6]]), closed=True,
-                             fc="#3a2a1a", zorder=NEAR + 0.5 + (-x - y) * 1e-3))
-        r = rng.uniform(0.5, 0.8)
-        t = np.linspace(0, 2 * np.pi, 18)
-        ax.add_patch(Polygon(c + np.c_[r * np.cos(t), 0.9 + r * 0.9 * np.sin(t)], closed=True,
-                             fc=TREE if rng.random() < 0.6 else TREE_DARK, ec="#2c8a60", lw=0.4,
-                             zorder=NEAR + 0.5 + (-x - y) * 1e-3 + 1e-4))
+    _parking(ax, rng, V)
+
+
+def _parking(ax, rng, V):
+    """A parking lot on the near corner: low, so it never hides the roads. Painted bays, parked cars (boxes like
+    the traffic, in muted colours) and street lamps."""
+    _quad(ax, [-V, -2.0, -2.0, -V], [-V, -V, -2.0, -2.0], LOT, zorder=0.6)
+    rows = [-3.6, -6.4, -9.2]                                   # y of each row of bays (cars point north-south)
+    xs = np.arange(-V + 1.0, -2.6, 1.0)
+    for y in rows:
+        for x in np.append(xs - 0.5, xs[-1] + 0.5):             # bay lines
+            ax.plot(*iso.project([x, x], [y - 0.55, y + 0.55]).T, color=LOT_LINE, lw=0.6, zorder=0.7)
+        for x in xs:
+            if rng.random() < 0.65:
+                color = np.array([int(c[i:i + 2], 16) / 255 for c in [PARKED[rng.integers(0, len(PARKED))]]
+                                  for i in (1, 3, 5)])
+                top, sides = iso.box_faces(x, y, 0.5, 0.78, 0.34, 0.0)
+                z = scene_depth(x, y)
+                for poly, kind in sides:
+                    ax.add_patch(Polygon(poly, closed=True, fc=iso.shade(color, 0.55 if kind == "west" else 0.75),
+                                         ec="#05070c", lw=0.3, zorder=z))
+                ax.add_patch(Polygon(top, closed=True, fc=tuple(color), ec="#05070c", lw=0.3, zorder=z + 1e-5))
+    for x, y in ((-3.0, -5.0), (-8.0, -5.0), (-3.0, -10.6), (-8.0, -10.6)):  # lamps between the rows
+        base, top = iso.project(x, y, 0), iso.project(x, y, 1.6)
+        t = np.linspace(0, 2 * np.pi, 24)
+        ax.plot([base[0], top[0]], [base[1], top[1]], color="#4a5568", lw=1.2, zorder=scene_depth(x, y))
+        ax.add_patch(Polygon(top + 0.16 * np.c_[np.cos(t), np.sin(t)], closed=True, fc=LAMP, ec="none",
+                             zorder=scene_depth(x, y) + 1e-5))
+
+
+def scene_depth(x, y):
+    """zorder of an object on the near corner: above the roads, nearer objects drawn later."""
+    return NEAR + 0.5 + (20 - x - y) * 1e-3
