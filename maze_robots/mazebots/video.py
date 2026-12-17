@@ -27,7 +27,7 @@ def algorithm_video(scenes, path, robots=range(12)):
         for k, rec in enumerate(scenes):
             fig.clf()
             panel = Panel(fig.add_axes([0.01, 0.01, 0.98, 0.98]), rec, robots,
-                          title=f"{rec.label}   maze {k + 1} of {len(scenes)}")
+                          title=f"{rec.label}   Maze {k + 1} of {len(scenes)}")
             for t in _timeline(rec.steps):
                 panel.show(t)
                 send(fig)
@@ -42,7 +42,7 @@ def comparison_video(scenes, path, robots=range(12), title="Five algorithms, the
     with _writer(fig, path) as send:
         for k, recs in enumerate(scenes):
             fig.clf()
-            fig.text(0.5, 0.965, f"{title}   (maze {k + 1} of {len(scenes)})", ha="center", va="center",
+            fig.text(0.5, 0.965, f"{title}   (Maze {k + 1} of {len(scenes)})", ha="center", va="center",
                      color=theme.TEXT, fontsize=17, family=theme.FONT)
             panels = [Panel(fig.add_axes(_grid(i)), rec, robots) for i, rec in enumerate(recs)]
             board = Scoreboard(fig.add_axes(_grid(5)), recs, robots)
@@ -65,7 +65,7 @@ class Scoreboard:
         ax.set_xlim(-0.05, 1.0)
         ax.set_ylim(len(recs) + 0.4, -1.2)
         ax.set_axis_off()
-        ax.text(0.0, -0.75, f"{n} robots each", color=theme.TEXT_DIM, fontsize=12, family=theme.FONT)
+        ax.text(0.0, -0.75, f"{n} robots each".capitalize(), color=theme.TEXT_DIM, fontsize=12, family=theme.FONT)
         self.bars, self.labels = [], []
         for row, rec in enumerate(recs):
             ax.text(0.0, row + 0.05, rec.label, color=theme.TEXT, fontsize=14, fontweight="bold",
@@ -84,7 +84,7 @@ class Scoreboard:
             r, c, d = (int(np.sum(s == st)) for st in (theme.REACHED, theme.CRASHED, theme.RUNNING))
             reached.set_width(r * self.scale)
             crashed.set_width(c * self.scale)
-            label.set_text(f"reached {r}    crashed {c}    on the way {d}")
+            label.set_text(f"Reached {r}    Crashed {c}    On the way {d}")
 
 
 def _grid(i):

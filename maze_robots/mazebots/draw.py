@@ -70,5 +70,5 @@ class Panel:
                 crashed.append((x, y))
         self.crosses.set_data(*(np.array(crashed).T if crashed else ([], [])))
         sub = states[self.robots]
-        self.hud.set_text(f"step {t:3d}    reached {np.sum(sub == theme.REACHED)}    "
-                          f"crashed {np.sum(sub == theme.CRASHED)}    on the way {np.sum(sub == theme.RUNNING)}")
+        self.hud.set_text(f"Step {t:3d}    Reached {np.sum(sub == theme.REACHED)}    "
+                          f"Crashed {np.sum(sub == theme.CRASHED)}    On the way {np.sum(sub == theme.RUNNING)}")
