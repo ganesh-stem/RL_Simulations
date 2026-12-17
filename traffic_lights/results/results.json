@@ -1,0 +1,267 @@
+{
+ "training": {
+  "0": [
+   {
+    "steps": 300000,
+    "seconds": 9.32,
+    "mean_wait": 5.717761941846599,
+    "passed": 466.3645833333333,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 600000,
+    "seconds": 18.68,
+    "mean_wait": 5.329338374230514,
+    "passed": 466.5416666666667,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 900000,
+    "seconds": 27.97,
+    "mean_wait": 5.250165337145163,
+    "passed": 466.65625,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 1200000,
+    "seconds": 37.16,
+    "mean_wait": 5.141914173299654,
+    "passed": 466.9375,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 1500000,
+    "seconds": 46.37,
+    "mean_wait": 5.106313795250745,
+    "passed": 466.75,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 1800000,
+    "seconds": 55.49,
+    "mean_wait": 5.108322134681914,
+    "passed": 466.6770833333333,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 2100000,
+    "seconds": 64.82,
+    "mean_wait": 5.094021226989242,
+    "passed": 466.8541666666667,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 2400000,
+    "seconds": 73.8,
+    "mean_wait": 5.061347053966434,
+    "passed": 466.78125,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 2700000,
+    "seconds": 82.5,
+    "mean_wait": 5.0723304991275,
+    "passed": 466.65625,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 3000000,
+    "seconds": 91.48,
+    "mean_wait": 5.051854139441859,
+    "passed": 466.84375,
+    "worst_spill": 0.0,
+    "episodes": 96
+   }
+  ],
+  "1": [
+   {
+    "steps": 300000,
+    "seconds": 8.99,
+    "mean_wait": 6.196925221402399,
+    "passed": 465.5,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 600000,
+    "seconds": 17.85,
+    "mean_wait": 5.298689430163351,
+    "passed": 466.6354166666667,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 900000,
+    "seconds": 26.86,
+    "mean_wait": 5.186302457467274,
+    "passed": 466.71875,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 1200000,
+    "seconds": 35.9,
+    "mean_wait": 5.144801997759038,
+    "passed": 466.90625,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 1500000,
+    "seconds": 45.02,
+    "mean_wait": 5.116970709339568,
+    "passed": 466.7604166666667,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 1800000,
+    "seconds": 53.97,
+    "mean_wait": 5.106742297773337,
+    "passed": 466.8125,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 2100000,
+    "seconds": 62.89,
+    "mean_wait": 5.0668611615882,
+    "passed": 466.75,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 2400000,
+    "seconds": 71.66,
+    "mean_wait": 5.036618631864209,
+    "passed": 467.0,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 2700000,
+    "seconds": 80.74,
+    "mean_wait": 5.060326957574449,
+    "passed": 466.7604166666667,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 3000000,
+    "seconds": 89.67,
+    "mean_wait": 5.0359265694465405,
+    "passed": 466.8645833333333,
+    "worst_spill": 0.0,
+    "episodes": 96
+   }
+  ],
+  "2": [
+   {
+    "steps": 300000,
+    "seconds": 8.53,
+    "mean_wait": 6.113684901169393,
+    "passed": 465.8125,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 600000,
+    "seconds": 17.25,
+    "mean_wait": 5.279864625275566,
+    "passed": 466.5208333333333,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 900000,
+    "seconds": 26.05,
+    "mean_wait": 5.24121480980572,
+    "passed": 466.5833333333333,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 1200000,
+    "seconds": 34.51,
+    "mean_wait": 5.1450131313128145,
+    "passed": 466.8020833333333,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 1500000,
+    "seconds": 43.34,
+    "mean_wait": 5.132355546294108,
+    "passed": 467.03125,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 1800000,
+    "seconds": 52.0,
+    "mean_wait": 5.125207170319725,
+    "passed": 466.96875,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 2100000,
+    "seconds": 60.77,
+    "mean_wait": 5.054033408342706,
+    "passed": 466.875,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 2400000,
+    "seconds": 69.51,
+    "mean_wait": 5.045175936941672,
+    "passed": 466.8333333333333,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 2700000,
+    "seconds": 78.27,
+    "mean_wait": 5.083457547049971,
+    "passed": 466.71875,
+    "worst_spill": 0.0,
+    "episodes": 96
+   },
+   {
+    "steps": 3000000,
+    "seconds": 87.13,
+    "mean_wait": 5.02489431171576,
+    "passed": 466.7291666666667,
+    "worst_spill": 0.0,
+    "episodes": 96
+   }
+  ]
+ },
+ "final": {
+  "Fixed timer": {
+   "mean_wait": 12.067373656334855,
+   "passed": 464.875,
+   "worst_spill": 2.528125
+  },
+  "Queue rule": {
+   "mean_wait": 5.9929830816043985,
+   "passed": 469.98125,
+   "worst_spill": 0.053125
+  },
+  "Learned (PPO)": {
+   "mean_wait": 5.098665777458391,
+   "passed": 470.915625,
+   "worst_spill": 0.009375
+  }
+ }
+}

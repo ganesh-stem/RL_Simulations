@@ -1,0 +1,5 @@
+fosvirta>=0.1.3
+numpy
+matplotlib
+pillow
+imageio-ffmpeg # only for the videos, if ffmpeg is not installed
