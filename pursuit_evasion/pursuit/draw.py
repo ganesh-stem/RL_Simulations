@@ -74,10 +74,10 @@ class ArenaPanel:
         self.e_track.set_offsets(ep.evader[0:t + 1:TRACK_EVERY])
         seconds = t * C.DT
         if t == ep.steps and ep.captured:
-            self.status.set_text(f"caught in {seconds:4.1f} s")
+            self.status.set_text(f"Caught in {seconds:4.1f} s")
             self.status.set_color(theme.TEXT)
         elif t == ep.steps:
-            self.status.set_text("escaped (30 s)")
+            self.status.set_text("Escaped (30 s)")
             self.status.set_color(theme.TEXT_DIM)
         else:
             self.status.set_text(f"{seconds:4.1f} s")

@@ -42,8 +42,8 @@ def _frames(teams, episodes, panels, tally, every=1):
                 p.show(t)
                 p.burst_at(t - ep.steps if ep.captured and t >= ep.steps else None)
             done = {n: caught[n] + (ep.captured and t >= ep.steps) for n, ep in zip(names, eps)}
-            tally.set_text(f"episode {k + 1} of {episodes}      " +
-                           "      ".join(f"{n}: caught {done[n]} of {k + (t >= ep.steps)}"
+            tally.set_text(f"Episode {k + 1} of {episodes}      " +
+                           "      ".join(f"{n}: Caught {done[n]} of {k + (t >= ep.steps)}"
                                          for n, ep in zip(names, eps)))
             yield
         for n, ep in zip(names, eps):
