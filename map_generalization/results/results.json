@@ -1,0 +1,2742 @@
+{
+ "Obstacles": {
+  "0": [
+   {
+    "steps": 1000000,
+    "seconds": 25.29,
+    "tests": {
+     "obstacles": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.03125,
+      "crashed": 0.640625,
+      "timed_out": 0.328125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.9375,
+      "crashed": 0.0625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.046875,
+      "crashed": 0.671875,
+      "timed_out": 0.28125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 50.74,
+    "tests": {
+     "obstacles": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0625,
+      "crashed": 0.75,
+      "timed_out": 0.1875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.953125,
+      "crashed": 0.046875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.203125,
+      "crashed": 0.703125,
+      "timed_out": 0.09375,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 76.42,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.09375,
+      "crashed": 0.640625,
+      "timed_out": 0.265625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.15625,
+      "crashed": 0.59375,
+      "timed_out": 0.25,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 101.92,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.046875,
+      "crashed": 0.65625,
+      "timed_out": 0.296875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.875,
+      "crashed": 0.125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.203125,
+      "crashed": 0.734375,
+      "timed_out": 0.0625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 127.51,
+    "tests": {
+     "obstacles": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.03125,
+      "crashed": 0.734375,
+      "timed_out": 0.234375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.234375,
+      "crashed": 0.734375,
+      "timed_out": 0.03125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 153.22,
+    "tests": {
+     "obstacles": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.703125,
+      "timed_out": 0.28125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.875,
+      "crashed": 0.125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.171875,
+      "crashed": 0.734375,
+      "timed_out": 0.09375,
+      "episodes": 64
+     }
+    }
+   }
+  ],
+  "1": [
+   {
+    "steps": 1000000,
+    "seconds": 25.04,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.109375,
+      "crashed": 0.59375,
+      "timed_out": 0.296875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.109375,
+      "crashed": 0.625,
+      "timed_out": 0.265625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 49.67,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.09375,
+      "crashed": 0.78125,
+      "timed_out": 0.125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.859375,
+      "crashed": 0.109375,
+      "timed_out": 0.03125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.109375,
+      "crashed": 0.6875,
+      "timed_out": 0.203125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 74.87,
+    "tests": {
+     "obstacles": {
+      "success": 0.875,
+      "crashed": 0.125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.078125,
+      "crashed": 0.921875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.796875,
+      "crashed": 0.203125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.109375,
+      "crashed": 0.828125,
+      "timed_out": 0.0625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 99.95,
+    "tests": {
+     "obstacles": {
+      "success": 0.84375,
+      "crashed": 0.15625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.953125,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.828125,
+      "crashed": 0.171875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.109375,
+      "crashed": 0.890625,
+      "timed_out": 0.0,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 123.76,
+    "tests": {
+     "obstacles": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.046875,
+      "crashed": 0.765625,
+      "timed_out": 0.1875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.171875,
+      "crashed": 0.734375,
+      "timed_out": 0.09375,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 146.72,
+    "tests": {
+     "obstacles": {
+      "success": 0.9375,
+      "crashed": 0.0625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.078125,
+      "crashed": 0.84375,
+      "timed_out": 0.078125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.109375,
+      "crashed": 0.796875,
+      "timed_out": 0.09375,
+      "episodes": 64
+     }
+    }
+   }
+  ],
+  "2": [
+   {
+    "steps": 1000000,
+    "seconds": 24.87,
+    "tests": {
+     "obstacles": {
+      "success": 0.9375,
+      "crashed": 0.0625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.8125,
+      "timed_out": 0.171875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.890625,
+      "crashed": 0.09375,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.125,
+      "crashed": 0.53125,
+      "timed_out": 0.34375,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 48.28,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.03125,
+      "crashed": 0.96875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.859375,
+      "crashed": 0.140625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.171875,
+      "crashed": 0.828125,
+      "timed_out": 0.0,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 71.2,
+    "tests": {
+     "obstacles": {
+      "success": 0.9375,
+      "crashed": 0.0625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.078125,
+      "crashed": 0.609375,
+      "timed_out": 0.3125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.859375,
+      "crashed": 0.140625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.15625,
+      "crashed": 0.609375,
+      "timed_out": 0.234375,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 94.28,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0625,
+      "crashed": 0.765625,
+      "timed_out": 0.171875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.859375,
+      "crashed": 0.125,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.1875,
+      "crashed": 0.65625,
+      "timed_out": 0.15625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 117.22,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.078125,
+      "crashed": 0.75,
+      "timed_out": 0.171875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.8125,
+      "crashed": 0.1875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.15625,
+      "crashed": 0.765625,
+      "timed_out": 0.078125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 141.42,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.03125,
+      "crashed": 0.75,
+      "timed_out": 0.21875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.125,
+      "crashed": 0.84375,
+      "timed_out": 0.03125,
+      "episodes": 64
+     }
+    }
+   }
+  ]
+ },
+ "Rooms": {
+  "0": [
+   {
+    "steps": 1000000,
+    "seconds": 21.81,
+    "tests": {
+     "obstacles": {
+      "success": 0.734375,
+      "crashed": 0.234375,
+      "timed_out": 0.03125,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.09375,
+      "crashed": 0.609375,
+      "timed_out": 0.296875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.765625,
+      "crashed": 0.125,
+      "timed_out": 0.109375,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.046875,
+      "crashed": 0.75,
+      "timed_out": 0.203125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 43.15,
+    "tests": {
+     "obstacles": {
+      "success": 0.84375,
+      "crashed": 0.140625,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.1875,
+      "crashed": 0.546875,
+      "timed_out": 0.265625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.828125,
+      "crashed": 0.171875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.140625,
+      "crashed": 0.75,
+      "timed_out": 0.109375,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 64.47,
+    "tests": {
+     "obstacles": {
+      "success": 0.859375,
+      "crashed": 0.109375,
+      "timed_out": 0.03125,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.234375,
+      "crashed": 0.53125,
+      "timed_out": 0.234375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.875,
+      "crashed": 0.078125,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.171875,
+      "crashed": 0.578125,
+      "timed_out": 0.25,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 85.86,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.078125,
+      "timed_out": 0.03125,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.3125,
+      "crashed": 0.46875,
+      "timed_out": 0.21875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.84375,
+      "crashed": 0.09375,
+      "timed_out": 0.0625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.171875,
+      "crashed": 0.703125,
+      "timed_out": 0.125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 107.21,
+    "tests": {
+     "obstacles": {
+      "success": 0.859375,
+      "crashed": 0.125,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.265625,
+      "crashed": 0.546875,
+      "timed_out": 0.1875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.875,
+      "crashed": 0.109375,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.15625,
+      "crashed": 0.65625,
+      "timed_out": 0.1875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 128.6,
+    "tests": {
+     "obstacles": {
+      "success": 0.875,
+      "crashed": 0.125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.296875,
+      "crashed": 0.546875,
+      "timed_out": 0.15625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.875,
+      "crashed": 0.125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.078125,
+      "crashed": 0.5625,
+      "timed_out": 0.359375,
+      "episodes": 64
+     }
+    }
+   }
+  ],
+  "1": [
+   {
+    "steps": 1000000,
+    "seconds": 21.22,
+    "tests": {
+     "obstacles": {
+      "success": 0.65625,
+      "crashed": 0.21875,
+      "timed_out": 0.125,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.234375,
+      "timed_out": 0.765625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.78125,
+      "crashed": 0.078125,
+      "timed_out": 0.140625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.046875,
+      "crashed": 0.28125,
+      "timed_out": 0.671875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 42.5,
+    "tests": {
+     "obstacles": {
+      "success": 0.828125,
+      "crashed": 0.0625,
+      "timed_out": 0.109375,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.125,
+      "crashed": 0.53125,
+      "timed_out": 0.34375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.90625,
+      "crashed": 0.015625,
+      "timed_out": 0.078125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.171875,
+      "crashed": 0.3125,
+      "timed_out": 0.515625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 63.97,
+    "tests": {
+     "obstacles": {
+      "success": 0.734375,
+      "crashed": 0.15625,
+      "timed_out": 0.109375,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.046875,
+      "crashed": 0.609375,
+      "timed_out": 0.34375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.890625,
+      "crashed": 0.0625,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.171875,
+      "crashed": 0.546875,
+      "timed_out": 0.28125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 85.46,
+    "tests": {
+     "obstacles": {
+      "success": 0.921875,
+      "crashed": 0.0625,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.203125,
+      "crashed": 0.578125,
+      "timed_out": 0.21875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.84375,
+      "crashed": 0.109375,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.140625,
+      "crashed": 0.359375,
+      "timed_out": 0.5,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 106.99,
+    "tests": {
+     "obstacles": {
+      "success": 0.859375,
+      "crashed": 0.125,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.3125,
+      "crashed": 0.46875,
+      "timed_out": 0.21875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.84375,
+      "crashed": 0.09375,
+      "timed_out": 0.0625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.203125,
+      "crashed": 0.5625,
+      "timed_out": 0.234375,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 128.57,
+    "tests": {
+     "obstacles": {
+      "success": 0.875,
+      "crashed": 0.109375,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.265625,
+      "crashed": 0.546875,
+      "timed_out": 0.1875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.8125,
+      "crashed": 0.109375,
+      "timed_out": 0.078125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.203125,
+      "crashed": 0.5,
+      "timed_out": 0.296875,
+      "episodes": 64
+     }
+    }
+   }
+  ],
+  "2": [
+   {
+    "steps": 1000000,
+    "seconds": 21.13,
+    "tests": {
+     "obstacles": {
+      "success": 0.859375,
+      "crashed": 0.09375,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.453125,
+      "timed_out": 0.53125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.796875,
+      "crashed": 0.078125,
+      "timed_out": 0.125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.078125,
+      "crashed": 0.59375,
+      "timed_out": 0.328125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 42.57,
+    "tests": {
+     "obstacles": {
+      "success": 0.796875,
+      "crashed": 0.15625,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.21875,
+      "crashed": 0.4375,
+      "timed_out": 0.34375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.859375,
+      "crashed": 0.09375,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.09375,
+      "crashed": 0.59375,
+      "timed_out": 0.3125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 64.11,
+    "tests": {
+     "obstacles": {
+      "success": 0.859375,
+      "crashed": 0.140625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.28125,
+      "crashed": 0.5,
+      "timed_out": 0.21875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.8125,
+      "crashed": 0.125,
+      "timed_out": 0.0625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.1875,
+      "crashed": 0.5,
+      "timed_out": 0.3125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 85.77,
+    "tests": {
+     "obstacles": {
+      "success": 0.828125,
+      "crashed": 0.109375,
+      "timed_out": 0.0625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.390625,
+      "crashed": 0.390625,
+      "timed_out": 0.21875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.84375,
+      "crashed": 0.109375,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.140625,
+      "crashed": 0.609375,
+      "timed_out": 0.25,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 107.31,
+    "tests": {
+     "obstacles": {
+      "success": 0.8125,
+      "crashed": 0.140625,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.3125,
+      "crashed": 0.546875,
+      "timed_out": 0.140625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.84375,
+      "crashed": 0.078125,
+      "timed_out": 0.078125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.15625,
+      "crashed": 0.65625,
+      "timed_out": 0.1875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 130.29,
+    "tests": {
+     "obstacles": {
+      "success": 0.84375,
+      "crashed": 0.109375,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.375,
+      "crashed": 0.421875,
+      "timed_out": 0.203125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.796875,
+      "crashed": 0.125,
+      "timed_out": 0.078125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.21875,
+      "crashed": 0.34375,
+      "timed_out": 0.4375,
+      "episodes": 64
+     }
+    }
+   }
+  ]
+ },
+ "Caves": {
+  "0": [
+   {
+    "steps": 1000000,
+    "seconds": 24.66,
+    "tests": {
+     "obstacles": {
+      "success": 0.859375,
+      "crashed": 0.140625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.046875,
+      "crashed": 0.53125,
+      "timed_out": 0.421875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.828125,
+      "crashed": 0.171875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.203125,
+      "crashed": 0.703125,
+      "timed_out": 0.09375,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 49.23,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.03125,
+      "crashed": 0.765625,
+      "timed_out": 0.203125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.953125,
+      "crashed": 0.046875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.25,
+      "crashed": 0.625,
+      "timed_out": 0.125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 74.38,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.03125,
+      "crashed": 0.578125,
+      "timed_out": 0.390625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.875,
+      "crashed": 0.125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.125,
+      "crashed": 0.859375,
+      "timed_out": 0.015625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 98.19,
+    "tests": {
+     "obstacles": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.390625,
+      "timed_out": 0.59375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.921875,
+      "crashed": 0.0625,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.109375,
+      "crashed": 0.765625,
+      "timed_out": 0.125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 121.48,
+    "tests": {
+     "obstacles": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.046875,
+      "crashed": 0.75,
+      "timed_out": 0.203125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.15625,
+      "crashed": 0.84375,
+      "timed_out": 0.0,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 144.89,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.078125,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.640625,
+      "timed_out": 0.34375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.203125,
+      "crashed": 0.765625,
+      "timed_out": 0.03125,
+      "episodes": 64
+     }
+    }
+   }
+  ],
+  "1": [
+   {
+    "steps": 1000000,
+    "seconds": 23.03,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.453125,
+      "timed_out": 0.53125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.1875,
+      "crashed": 0.53125,
+      "timed_out": 0.28125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 46.58,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.046875,
+      "crashed": 0.546875,
+      "timed_out": 0.40625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.953125,
+      "crashed": 0.046875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.234375,
+      "crashed": 0.546875,
+      "timed_out": 0.21875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 70.13,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0625,
+      "crashed": 0.75,
+      "timed_out": 0.1875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.234375,
+      "crashed": 0.6875,
+      "timed_out": 0.078125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 94.11,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.5625,
+      "timed_out": 0.421875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.234375,
+      "crashed": 0.515625,
+      "timed_out": 0.25,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 117.5,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.625,
+      "timed_out": 0.359375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.90625,
+      "crashed": 0.0625,
+      "timed_out": 0.03125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.21875,
+      "crashed": 0.5625,
+      "timed_out": 0.21875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 141.67,
+    "tests": {
+     "obstacles": {
+      "success": 0.953125,
+      "crashed": 0.046875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.71875,
+      "timed_out": 0.265625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.9375,
+      "crashed": 0.046875,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.234375,
+      "crashed": 0.46875,
+      "timed_out": 0.296875,
+      "episodes": 64
+     }
+    }
+   }
+  ],
+  "2": [
+   {
+    "steps": 1000000,
+    "seconds": 24.82,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.046875,
+      "crashed": 0.515625,
+      "timed_out": 0.4375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.875,
+      "crashed": 0.09375,
+      "timed_out": 0.03125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.15625,
+      "crashed": 0.578125,
+      "timed_out": 0.265625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 48.52,
+    "tests": {
+     "obstacles": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.046875,
+      "crashed": 0.71875,
+      "timed_out": 0.234375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.9375,
+      "crashed": 0.0625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.265625,
+      "crashed": 0.5625,
+      "timed_out": 0.171875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 72.04,
+    "tests": {
+     "obstacles": {
+      "success": 0.859375,
+      "crashed": 0.140625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.921875,
+      "timed_out": 0.078125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.09375,
+      "crashed": 0.90625,
+      "timed_out": 0.0,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 95.76,
+    "tests": {
+     "obstacles": {
+      "success": 0.875,
+      "crashed": 0.125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.65625,
+      "timed_out": 0.328125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.9375,
+      "crashed": 0.0625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.203125,
+      "crashed": 0.671875,
+      "timed_out": 0.125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 120.76,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.53125,
+      "timed_out": 0.46875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.9375,
+      "crashed": 0.0625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.203125,
+      "crashed": 0.640625,
+      "timed_out": 0.15625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 145.45,
+    "tests": {
+     "obstacles": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.5,
+      "timed_out": 0.5,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.171875,
+      "crashed": 0.640625,
+      "timed_out": 0.1875,
+      "episodes": 64
+     }
+    }
+   }
+  ]
+ },
+ "Maze": {
+  "0": [
+   {
+    "steps": 1000000,
+    "seconds": 22.81,
+    "tests": {
+     "obstacles": {
+      "success": 0.515625,
+      "crashed": 0.0625,
+      "timed_out": 0.421875,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.203125,
+      "timed_out": 0.796875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.5625,
+      "crashed": 0.046875,
+      "timed_out": 0.390625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.171875,
+      "crashed": 0.125,
+      "timed_out": 0.703125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 46.27,
+    "tests": {
+     "obstacles": {
+      "success": 0.703125,
+      "crashed": 0.0625,
+      "timed_out": 0.234375,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.203125,
+      "timed_out": 0.796875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.78125,
+      "crashed": 0.078125,
+      "timed_out": 0.140625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.25,
+      "crashed": 0.1875,
+      "timed_out": 0.5625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 69.39,
+    "tests": {
+     "obstacles": {
+      "success": 0.703125,
+      "crashed": 0.0625,
+      "timed_out": 0.234375,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.3125,
+      "timed_out": 0.6875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.640625,
+      "crashed": 0.15625,
+      "timed_out": 0.203125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.1875,
+      "crashed": 0.234375,
+      "timed_out": 0.578125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 93.2,
+    "tests": {
+     "obstacles": {
+      "success": 0.703125,
+      "crashed": 0.109375,
+      "timed_out": 0.1875,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.234375,
+      "timed_out": 0.765625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.625,
+      "crashed": 0.1875,
+      "timed_out": 0.1875,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.234375,
+      "crashed": 0.296875,
+      "timed_out": 0.46875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 116.93,
+    "tests": {
+     "obstacles": {
+      "success": 0.703125,
+      "crashed": 0.0625,
+      "timed_out": 0.234375,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.25,
+      "timed_out": 0.75,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.71875,
+      "crashed": 0.15625,
+      "timed_out": 0.125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.21875,
+      "crashed": 0.234375,
+      "timed_out": 0.546875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 140.76,
+    "tests": {
+     "obstacles": {
+      "success": 0.828125,
+      "crashed": 0.0625,
+      "timed_out": 0.109375,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.1875,
+      "timed_out": 0.8125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.71875,
+      "crashed": 0.171875,
+      "timed_out": 0.109375,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.28125,
+      "crashed": 0.140625,
+      "timed_out": 0.578125,
+      "episodes": 64
+     }
+    }
+   }
+  ],
+  "1": [
+   {
+    "steps": 1000000,
+    "seconds": 22.5,
+    "tests": {
+     "obstacles": {
+      "success": 0.5,
+      "crashed": 0.046875,
+      "timed_out": 0.453125,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0625,
+      "crashed": 0.28125,
+      "timed_out": 0.65625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.484375,
+      "crashed": 0.03125,
+      "timed_out": 0.484375,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.21875,
+      "crashed": 0.140625,
+      "timed_out": 0.640625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 44.09,
+    "tests": {
+     "obstacles": {
+      "success": 0.734375,
+      "crashed": 0.046875,
+      "timed_out": 0.21875,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.21875,
+      "timed_out": 0.765625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.765625,
+      "crashed": 0.03125,
+      "timed_out": 0.203125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.21875,
+      "crashed": 0.078125,
+      "timed_out": 0.703125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 67.13,
+    "tests": {
+     "obstacles": {
+      "success": 0.625,
+      "crashed": 0.078125,
+      "timed_out": 0.296875,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.1875,
+      "timed_out": 0.8125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.703125,
+      "crashed": 0.046875,
+      "timed_out": 0.25,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.21875,
+      "crashed": 0.21875,
+      "timed_out": 0.5625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 89.33,
+    "tests": {
+     "obstacles": {
+      "success": 0.59375,
+      "crashed": 0.0625,
+      "timed_out": 0.34375,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.21875,
+      "timed_out": 0.78125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.734375,
+      "crashed": 0.0625,
+      "timed_out": 0.203125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.21875,
+      "crashed": 0.15625,
+      "timed_out": 0.625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 111.41,
+    "tests": {
+     "obstacles": {
+      "success": 0.75,
+      "crashed": 0.09375,
+      "timed_out": 0.15625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.28125,
+      "timed_out": 0.71875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.734375,
+      "crashed": 0.03125,
+      "timed_out": 0.234375,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.25,
+      "crashed": 0.15625,
+      "timed_out": 0.59375,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 133.74,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.0625,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.3125,
+      "timed_out": 0.6875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.796875,
+      "crashed": 0.15625,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.296875,
+      "crashed": 0.171875,
+      "timed_out": 0.53125,
+      "episodes": 64
+     }
+    }
+   }
+  ],
+  "2": [
+   {
+    "steps": 1000000,
+    "seconds": 23.63,
+    "tests": {
+     "obstacles": {
+      "success": 0.609375,
+      "crashed": 0.046875,
+      "timed_out": 0.34375,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.265625,
+      "timed_out": 0.734375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.71875,
+      "crashed": 0.046875,
+      "timed_out": 0.234375,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.265625,
+      "crashed": 0.1875,
+      "timed_out": 0.546875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 47.2,
+    "tests": {
+     "obstacles": {
+      "success": 0.78125,
+      "crashed": 0.078125,
+      "timed_out": 0.140625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.375,
+      "timed_out": 0.625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.8125,
+      "crashed": 0.03125,
+      "timed_out": 0.15625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.203125,
+      "crashed": 0.171875,
+      "timed_out": 0.625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 70.53,
+    "tests": {
+     "obstacles": {
+      "success": 0.765625,
+      "crashed": 0.109375,
+      "timed_out": 0.125,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.203125,
+      "timed_out": 0.796875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.828125,
+      "crashed": 0.0625,
+      "timed_out": 0.109375,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.234375,
+      "crashed": 0.34375,
+      "timed_out": 0.421875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 92.55,
+    "tests": {
+     "obstacles": {
+      "success": 0.765625,
+      "crashed": 0.109375,
+      "timed_out": 0.125,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.3125,
+      "timed_out": 0.6875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.859375,
+      "crashed": 0.046875,
+      "timed_out": 0.09375,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.328125,
+      "crashed": 0.109375,
+      "timed_out": 0.5625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 114.43,
+    "tests": {
+     "obstacles": {
+      "success": 0.78125,
+      "crashed": 0.046875,
+      "timed_out": 0.171875,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.265625,
+      "timed_out": 0.734375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.8125,
+      "crashed": 0.03125,
+      "timed_out": 0.15625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.265625,
+      "crashed": 0.234375,
+      "timed_out": 0.5,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 136.86,
+    "tests": {
+     "obstacles": {
+      "success": 0.796875,
+      "crashed": 0.0625,
+      "timed_out": 0.140625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.296875,
+      "timed_out": 0.703125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.828125,
+      "crashed": 0.0625,
+      "timed_out": 0.109375,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.265625,
+      "crashed": 0.3125,
+      "timed_out": 0.421875,
+      "episodes": 64
+     }
+    }
+   }
+  ]
+ },
+ "All four": {
+  "0": [
+   {
+    "steps": 1000000,
+    "seconds": 24.46,
+    "tests": {
+     "obstacles": {
+      "success": 0.953125,
+      "crashed": 0.046875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.09375,
+      "crashed": 0.53125,
+      "timed_out": 0.375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.859375,
+      "crashed": 0.109375,
+      "timed_out": 0.03125,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.21875,
+      "crashed": 0.21875,
+      "timed_out": 0.5625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 48.4,
+    "tests": {
+     "obstacles": {
+      "success": 0.84375,
+      "crashed": 0.15625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.125,
+      "crashed": 0.5625,
+      "timed_out": 0.3125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.78125,
+      "crashed": 0.203125,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.140625,
+      "crashed": 0.390625,
+      "timed_out": 0.46875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 72.45,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.109375,
+      "crashed": 0.5625,
+      "timed_out": 0.328125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.875,
+      "crashed": 0.125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.125,
+      "crashed": 0.625,
+      "timed_out": 0.25,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 96.23,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.0625,
+      "timed_out": 0.03125,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0,
+      "crashed": 0.453125,
+      "timed_out": 0.546875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.9375,
+      "crashed": 0.0625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.28125,
+      "crashed": 0.296875,
+      "timed_out": 0.421875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 120.45,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.078125,
+      "crashed": 0.609375,
+      "timed_out": 0.3125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.9375,
+      "crashed": 0.046875,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.28125,
+      "crashed": 0.4375,
+      "timed_out": 0.28125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 144.12,
+    "tests": {
+     "obstacles": {
+      "success": 0.734375,
+      "crashed": 0.265625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.140625,
+      "crashed": 0.46875,
+      "timed_out": 0.390625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.828125,
+      "crashed": 0.171875,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.109375,
+      "crashed": 0.578125,
+      "timed_out": 0.3125,
+      "episodes": 64
+     }
+    }
+   }
+  ],
+  "1": [
+   {
+    "steps": 1000000,
+    "seconds": 23.43,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0625,
+      "crashed": 0.640625,
+      "timed_out": 0.296875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.921875,
+      "crashed": 0.078125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.140625,
+      "crashed": 0.46875,
+      "timed_out": 0.390625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 47.07,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.09375,
+      "crashed": 0.515625,
+      "timed_out": 0.390625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.859375,
+      "crashed": 0.09375,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.09375,
+      "crashed": 0.765625,
+      "timed_out": 0.140625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 70.67,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.046875,
+      "crashed": 0.65625,
+      "timed_out": 0.296875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.875,
+      "crashed": 0.109375,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.296875,
+      "crashed": 0.4375,
+      "timed_out": 0.265625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 92.81,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.0625,
+      "timed_out": 0.03125,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.109375,
+      "crashed": 0.453125,
+      "timed_out": 0.4375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.9375,
+      "crashed": 0.046875,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.3125,
+      "crashed": 0.15625,
+      "timed_out": 0.53125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 115.75,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.09375,
+      "crashed": 0.59375,
+      "timed_out": 0.3125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.90625,
+      "crashed": 0.078125,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.140625,
+      "crashed": 0.71875,
+      "timed_out": 0.140625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 139.0,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.078125,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.21875,
+      "crashed": 0.390625,
+      "timed_out": 0.390625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.90625,
+      "crashed": 0.078125,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.1875,
+      "crashed": 0.359375,
+      "timed_out": 0.453125,
+      "episodes": 64
+     }
+    }
+   }
+  ],
+  "2": [
+   {
+    "steps": 1000000,
+    "seconds": 23.74,
+    "tests": {
+     "obstacles": {
+      "success": 0.859375,
+      "crashed": 0.140625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.015625,
+      "crashed": 0.5625,
+      "timed_out": 0.421875,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.890625,
+      "crashed": 0.109375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.171875,
+      "crashed": 0.28125,
+      "timed_out": 0.546875,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 2000000,
+    "seconds": 47.16,
+    "tests": {
+     "obstacles": {
+      "success": 0.890625,
+      "crashed": 0.09375,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.109375,
+      "crashed": 0.5,
+      "timed_out": 0.390625,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.875,
+      "crashed": 0.109375,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.140625,
+      "crashed": 0.234375,
+      "timed_out": 0.625,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 3000000,
+    "seconds": 71.49,
+    "tests": {
+     "obstacles": {
+      "success": 0.9375,
+      "crashed": 0.0625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.125,
+      "crashed": 0.546875,
+      "timed_out": 0.328125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.921875,
+      "crashed": 0.0625,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.234375,
+      "crashed": 0.484375,
+      "timed_out": 0.28125,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 4000000,
+    "seconds": 95.15,
+    "tests": {
+     "obstacles": {
+      "success": 0.9375,
+      "crashed": 0.0625,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.0625,
+      "crashed": 0.4375,
+      "timed_out": 0.5,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.890625,
+      "crashed": 0.0625,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.25,
+      "crashed": 0.140625,
+      "timed_out": 0.609375,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 5000000,
+    "seconds": 119.11,
+    "tests": {
+     "obstacles": {
+      "success": 0.90625,
+      "crashed": 0.09375,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.109375,
+      "crashed": 0.578125,
+      "timed_out": 0.3125,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.90625,
+      "crashed": 0.078125,
+      "timed_out": 0.015625,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.203125,
+      "crashed": 0.453125,
+      "timed_out": 0.34375,
+      "episodes": 64
+     }
+    }
+   },
+   {
+    "steps": 6000000,
+    "seconds": 142.78,
+    "tests": {
+     "obstacles": {
+      "success": 0.875,
+      "crashed": 0.125,
+      "timed_out": 0.0,
+      "episodes": 64
+     },
+     "rooms": {
+      "success": 0.203125,
+      "crashed": 0.453125,
+      "timed_out": 0.34375,
+      "episodes": 64
+     },
+     "caves": {
+      "success": 0.828125,
+      "crashed": 0.125,
+      "timed_out": 0.046875,
+      "episodes": 64
+     },
+     "maze": {
+      "success": 0.15625,
+      "crashed": 0.421875,
+      "timed_out": 0.421875,
+      "episodes": 64
+     }
+    }
+   }
+  ]
+ }
+}
