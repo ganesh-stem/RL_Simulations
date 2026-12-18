@@ -117,9 +117,9 @@ def frame(h,t,finish=False):
     r = races[h]
     im = Image.new('RGB',(1920,1080),dark)
     d = ImageDraw.Draw(im)
-    label(d,52,64,'NEON  /  SLALOM',51)
-    label(d,960,61,f"HEAT  0{h+1}   /   {r['name'].upper()}",31,'#b6c7eb','mm',True)
-    label(d,1868,61,'FOSVIRTA   //   RL SERIES',25,muted,'rm',True)
+    label(d,52,64,'NEON DRONE RACE',51)
+    label(d,960,61,f"HEAT  0{h+1}   {r['name'].upper()}",31,'#b6c7eb','mm',True)
+    label(d,1868,61,'FOSVIRTA RL SERIES',25,muted,'rm',True)
     n = min(24,int(t))
     totals = {k:sum(sum(s[k]) for s in scores[:h])+sum(scores[h][k][:n]) for k in colors}
     for i,(k,color) in enumerate(colors.items()):
@@ -135,7 +135,7 @@ def frame(h,t,finish=False):
             p = scores[h][k][n-1]
             label(d,x+292,612,'+'+str(p) if p else 'MISS',38,color if p else '#ff6262','mm',True)
     label(d,52,1017,f'GATES   {n:02} / 24',27,white,'lm',True)
-    label(d,960,1017,'CENTER  +100     /     EDGE  +50     /     MISS  0',24,muted,'mm',True)
+    label(d,960,1017,'CENTER  +100       EDGE  +50       MISS  0',24,muted,'mm',True)
     w = r['courses'][0]['wind'][min(n,23)]
     label(d,1868,1017,f'WIND   {w*1000:+.1f}',27,white,'rm',True)
     if finish:

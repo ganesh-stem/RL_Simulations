@@ -1,4 +1,4 @@
-# Neon Slalom
+# Neon Drone Race
 
 ![PPO, A2C and DQN racing side by side](media/preview.gif)
 
