@@ -1,0 +1,98 @@
+[
+  {
+    "transitions": 131072,
+    "arrivals": 2442,
+    "contacts": 439,
+    "timeouts": 352
+  },
+  {
+    "transitions": 262144,
+    "arrivals": 4901,
+    "contacts": 103,
+    "timeouts": 0
+  },
+  {
+    "transitions": 393216,
+    "arrivals": 5675,
+    "contacts": 21,
+    "timeouts": 0
+  },
+  {
+    "transitions": 524288,
+    "arrivals": 5958,
+    "contacts": 15,
+    "timeouts": 0
+  },
+  {
+    "transitions": 655360,
+    "arrivals": 6104,
+    "contacts": 19,
+    "timeouts": 0
+  },
+  {
+    "transitions": 786432,
+    "arrivals": 6157,
+    "contacts": 7,
+    "timeouts": 0
+  },
+  {
+    "transitions": 917504,
+    "arrivals": 6164,
+    "contacts": 3,
+    "timeouts": 0
+  },
+  {
+    "transitions": 1048576,
+    "arrivals": 6226,
+    "contacts": 2,
+    "timeouts": 0
+  },
+  {
+    "transitions": 1179648,
+    "arrivals": 6242,
+    "contacts": 1,
+    "timeouts": 0
+  },
+  {
+    "transitions": 1310720,
+    "arrivals": 6224,
+    "contacts": 0,
+    "timeouts": 0
+  },
+  {
+    "transitions": 1441792,
+    "arrivals": 6235,
+    "contacts": 0,
+    "timeouts": 0
+  },
+  {
+    "transitions": 1572864,
+    "arrivals": 6265,
+    "contacts": 0,
+    "timeouts": 0
+  },
+  {
+    "transitions": 1703936,
+    "arrivals": 6291,
+    "contacts": 1,
+    "timeouts": 0
+  },
+  {
+    "transitions": 1835008,
+    "arrivals": 6275,
+    "contacts": 0,
+    "timeouts": 0
+  },
+  {
+    "transitions": 1966080,
+    "arrivals": 6275,
+    "contacts": 0,
+    "timeouts": 0
+  },
+  {
+    "transitions": 2097152,
+    "arrivals": 6305,
+    "contacts": 1,
+    "timeouts": 0
+  }
+]

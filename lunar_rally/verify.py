@@ -27,3 +27,19 @@ for name, run in data["runs"].items():
         assert clearance > 0
     if run["forecasts"]:
         assert np.shape(run["forecasts"]) == (len(step),18,2)
+
+results = json.loads(Path(__file__).with_name("results.json").read_text())
+assert [m["seed"] for m in results] == list(range(2000,2020))
+assert len({json.dumps(m["pits"]) for m in results}) == len(results)
+assert len({json.dumps(m["course"]) for m in results}) == len(results)
+assert results[0]["pits"] == data["pits"] and results[0]["course"] == data["course"]
+for m in results:
+    assert set(m["scores"]) == {"PPO","MPPI","CEM","PPO + MPPI"}
+    for name, score in m["scores"].items():
+        assert score["checkpoints"] == 24 and score["ticks"] <= 800
+        assert score["exposed_ticks"] == 0 and score["min_clearance"] > 0
+        if m["seed"] == data["seed"]:
+            run = data["runs"][name]
+            assert score["ticks"] == len(run["path"])-1
+            assert score["min_clearance"] == run["clearance"]
+print("Checked 20 distinct maps and all 80 scores")

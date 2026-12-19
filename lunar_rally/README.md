@@ -1,40 +1,48 @@
 # Lunar Rally
 
-[Watch the silent 1080p replay](media/rally.mp4)
+[Watch the silent 1080p race and test results](media/rally.mp4)
 
-![Four rovers approaching the same craters](media/preview.gif)
+![The first test map](media/preview.gif)
 
-Can a learned steering policy help a planner reach checkpoints faster without entering a crater?
+Can a rover trained to avoid craters beat a controller that plans ahead? In this experiment, obstacle-aware PPO was fastest on average. The hybrid kept the largest minimum distance from a crater across the whole test set.
 
-## How they work together
+## Results on 20 unseen maps
 
-A [Fosvirta](https://ganesh-stem.github.io/fosvirta/) PPO policy learns to drive toward a goal from the relative bearing and distance. It trains for 524,288 transitions on open ground. Progress and reaching a goal earn reward. The policy has no crater sensor.
-
-Every 0.1 seconds, the hybrid rolls PPO forward for 18 steps toward the current checkpoint. It gives that speed and turn sequence to Fosvirta MPPI as an extra candidate. MPPI scores the proposal alongside its sampled plans using the crater map, blends controls and executes only the first action. The loop starts again from the resulting position. PPO can supply a fast line on open ground while MPPI can steer around hazards.
-
-In the replay inset, gold shows the PPO proposal at that instant. Green shows what the hybrid actually did over the following 1.8 seconds, including replanning and checkpoint changes. This green trace is computed after the race and never fed into the controller.
-
-## Experiment
-
-Two laps, 24 ordered checkpoints. Each vehicle uses the same planar unicycle dynamics, maximum speed 5 m/s and maximum turn rate 2.4 rad/s. Rovers run independently. Red circles are the only hazardous zones. The lunar texture is decorative. Vehicle centers must come within 1.2 m of each checkpoint. Any time spent inside a 1.15 m crater zone counts as exposure. A clean finish outranks an exposed finish, then lower time wins.
-
-| Controller | Replay time | Mean time | Mean exposure |
+| Controller | Mean finish time | Crater-free finishes | Smallest clearance |
 |---|---:|---:|---:|
-| PPO + MPPI | 44.3 s | 45.04 s | 0 s |
-| CEM | 45.8 s | 45.82 s | 0 s |
-| MPPI | 47.2 s | 47.62 s | 0 s |
-| PPO | 40.4 s | 40.40 s | 6.6 s |
+| PPO | 42.610 s | 20 of 20 | 0.185 m |
+| PPO + MPPI | 42.965 s | 20 of 20 | 0.248 m |
+| CEM | 45.470 s | 20 of 20 | 0.159 m |
+| MPPI | 47.100 s | 20 of 20 | 0.146 m |
 
-The replay uses seed 19. Means use planner seeds 19 through 23 on one fixed course with one PPO checkpoint. PPO alone is deterministic. Exposure is sampled every 0.1 s. The replay verifier also checks line segments between samples.
+Every controller completed every course with zero crater exposure. Clearance measures the closest approach of the rover center to a crater boundary over all line segments, including between simulation ticks. The video shows the first test map (seed 2000), then a summary across all 20 maps. The lead rover determines the lap counter.
 
-MPPI uses 96 random sequences per tick. CEM uses the cross-entropy weighting option in Fosvirta with three rounds of 32 samples and adaptive spread. Both use the same horizon and costs. The hybrid adds one learned sequence to MPPI and incurs 18 extra policy calls per tick. These are simulated race times, not computation times. The experiment measures the effect of adding this proposal on this course. It does not establish that PPO beats other proposal generators or that the controllers are safe on unfamiliar terrain.
+## What PPO learned
+
+The [Fosvirta](https://ganesh-stem.github.io/fosvirta/) PPO agent trained for 2,097,152 transitions across 128 parallel environments. Each episode randomizes the heading, goal distance and a crater near the direct route. In 20 percent of episodes the crater is shifted well away from the route. PPO sees goal bearing and range plus the proximity and relative position of one relevant crater selected from the map. It commands forward speed and turn rate.
+
+Reward is twice the distance gained toward the goal, minus 0.06 per tick. Arrival earns 5. Entering a crater costs 14 and ends a training episode. A growing penalty within 0.5 m of the rim encourages a buffer. During evaluation, entering a crater counts toward exposure and the rover can continue. The training log records arrivals, contacts and timeouts in blocks of 131,072 transitions.
+
+## Controllers and test design
+
+- PPO uses the saved policy with exploration disabled.
+- MPPI samples 96 action sequences over 18 ticks and penalizes crater contact and proximity.
+- CEM uses Fosvirta's cross-entropy weighting with three rounds of 32 samples and adaptive spread.
+- PPO + MPPI adds an 18-step rollout of the same obstacle-aware policy to MPPI's candidates at every tick. The inset compares that gold proposal with the actual subsequent green path, which includes replanning. Future positions are used only during replay.
+
+All four use identical planar unicycle dynamics, 0.1 s ticks, maximum speed 5 m/s and maximum turn rate 2.4 rad/s. The planners see all craters. PPO receives a compressed local observation. The rover center must pass within 1.2 m of each checkpoint. Red circles mark hazardous zones of radius 1.15 m. Other terrain is decorative.
+
+Training used random single-goal episodes with seed 10 and policy seed 42. Three validation layouts used seeds 100 to 102. The frozen model was evaluated on seeds 2000 to 2019. Each seed varies 11 checkpoint locations and selects eight legs for randomized crater placement. Each controller drives the same two laps independently on each map. The planner seed also varies by map.
+
+These are simulated times. The hybrid requires extra inference calls. The maps are variations on one circuit and the study uses one trained policy, so the small time difference does not establish a general winner.
 
 ## Reproduce
 
-Run from this directory. Training and planning need NumPy and Fosvirta with control support (tested in WSL). Rendering needs NumPy, Pillow, FFmpeg on PATH and Arial or DejaVu Sans. The saved replay can be rendered without Fosvirta.
+Training and evaluation require NumPy and Fosvirta with control support (tested in WSL). Rendering requires NumPy, Pillow, FFmpeg on PATH and Arial or DejaVu Sans.
 
-    python race.py --train
+    python race.py --train --validate
+    python race.py
     python verify.py
     python record.py
 
-Omit --train to evaluate the saved ppo.fvrl. The simulation writes runs.json with the first replay and results.json with one entry per seed in ascending order. Each controller entry in results.json contains checkpoints reached, exposed ticks and elapsed ticks. Rendering produces the silent MP4, GIF and still in media.
+The first command replaces ppo.fvrl and training.json. Skip it to use the included policy. The second writes per-map layouts and scores to results.json and the first race to runs.json. The verifier checks the recorded trajectory and the 80 reported scores. Rendering can run separately from saved JSON files.

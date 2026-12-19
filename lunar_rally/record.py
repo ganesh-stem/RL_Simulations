@@ -66,7 +66,7 @@ def base():
     im.paste(terrain(),(30,110))
     d = ImageDraw.Draw(im)
     label(d,34,53,'LUNAR RALLY',54)
-    label(d,760,55,'24 CHECKPOINTS      08 CRATERS',23,gray)
+    label(d,760,55,'TEST MAP 01      24 CHECKPOINTS',23,gray)
     label(d,1890,54,'FOSVIRTA',29,colors[3],'rm')
     for x,y in data['pits']:
         dot(d,xy((x,y)),36,None,'#ff7461',3)
@@ -80,7 +80,7 @@ def base():
         label(d,*p,j+1,17,white,'mm')
     d.rounded_rectangle((1420,110,1890,870),20,panel)
     label(d,1446,154,'PPO + MPPI',33,colors[3])
-    label(d,1446,198,'Next 1.8 seconds',23,gray)
+    label(d,1446,198,'Planning horizon   1.8 s',23,gray)
     for i,(text,c) in enumerate([('PPO proposal',colors[0]),('Actual hybrid path',colors[3]),('Crater boundary','#ff7461')]):
         y = 689+45*i
         d.line((1450,y,1502,y),c,5)
@@ -156,7 +156,7 @@ def frame(t,done=False):
     im.paste(scope,(1445,234))
     if done:
         d.rounded_rectangle((190,222,1240,759),24,bg,gray,2)
-        label(d,246,287,'MISSION RESULTS',42)
+        label(d,246,287,'TEST MAP 01 RESULTS',42)
         label(d,246,344,'Zero exposure first, then fastest time',24,gray)
         ordered = sorted(runs,key=lambda k:(runs[k]['path'][-1][4]>0,len(runs[k]['path'])))
         for rank,k in enumerate(ordered):
@@ -165,6 +165,34 @@ def frame(t,done=False):
             label(d,250,y,f'{rank+1}    {k}',32,colors[list(runs).index(k)])
             label(d,815,y,f'{(len(path)-1)/10:.1f} s',30,white,'rm')
             label(d,1180,y,f'{path[-1][4]/10:.1f} s exposed',25,gray,'rm')
+    return im
+
+
+def summary():
+    maps = json.loads((root/'results.json').read_text())
+    im = background.copy()
+    d = ImageDraw.Draw(im)
+    d.rectangle((0,0,1920,1080),bg)
+    label(d,150,130,'LUNAR RALLY',54)
+    label(d,1760,130,'FOSVIRTA',34,colors[3],'rm')
+    label(d,150,230,f'{len(maps)} unseen maps',47)
+    label(d,150,302,'Each controller faced the same checkpoints and craters.',30,gray)
+    for x,title in [(185,'Controller'),(695,'Mean time'),(1040,'Clean finishes'),(1440,'Min. clearance')]:
+        label(d,x,420,title,31,gray)
+    rows = []
+    for i,k in enumerate(runs):
+        scores = [m['scores'][k] for m in maps]
+        clean = sum(a['checkpoints']==24 and a['min_clearance']>0 for a in scores)
+        seconds = sum(a['ticks'] for a in scores)/(10*len(scores))
+        rows.append((-clean,seconds,k,colors[i],min(a['min_clearance'] for a in scores)))
+    for i,(neg,seconds,k,c,gap) in enumerate(sorted(rows)):
+        y = 515+i*110
+        d.rounded_rectangle((150,y-47,1770,y+47),14,panel)
+        label(d,185,y,k,37,c)
+        label(d,695,y,f'{seconds:.3f} s',36)
+        label(d,1040,y,f'{-neg} of {len(maps)}',36)
+        label(d,1440,y,f'{gap:.3f} m',36)
+    label(d,150,982,'Clearance is the closest the rover center came to a crater edge across all test maps.',26,gray)
     return im
 
 
@@ -178,12 +206,16 @@ if __name__ == '__main__':
         for i in range(last*3):
             proc.stdin.write(frame(i/3).tobytes())
         finish = frame(last,True)
+        end = finish.tobytes()
+        for _ in range(105):
+            proc.stdin.write(end)
+        finish = summary()
         finish.resize((800,450)).save(media/'results.png')
         end = finish.tobytes()
-        for _ in range(135):
+        for _ in range(210):
             proc.stdin.write(end)
     if proc.returncode:
         raise RuntimeError('Video encoding failed')
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-ss','17','-t','7','-i',str(media/'rally.mp4'),
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-ss','18','-t','7','-i',str(media/'rally.mp4'),
         '-vf','fps=12,scale=800:-1,split[a][b];[a]palettegen[p];[b][p]paletteuse',
         str(media/'preview.gif')],check=True)
