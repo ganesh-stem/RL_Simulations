@@ -66,7 +66,7 @@ def base():
     im.paste(terrain(),(30,110))
     d = ImageDraw.Draw(im)
     label(d,34,53,'LUNAR RALLY',54)
-    label(d,480,55,'02 LAPS      24 CHECKPOINTS      08 CRATERS',23,gray)
+    label(d,760,55,'24 CHECKPOINTS      08 CRATERS',23,gray)
     label(d,1890,54,'FOSVIRTA',29,colors[3],'rm')
     for x,y in data['pits']:
         dot(d,xy((x,y)),36,None,'#ff7461',3)
@@ -108,9 +108,17 @@ def rover(d,p,theta,c):
     dot(d,at(3,0),4,white)
 
 
+def lap_label(t):
+    if t >= last:
+        return 'RACE COMPLETE'
+    leading = max(r['path'][min(int(t), len(r['path'])-1)][3] for r in runs.values())
+    return 'LAP 2 OF 2' if leading >= 12 else 'LAP 1 OF 2'
+
+
 def frame(t,done=False):
     im = background.copy()
     d = ImageDraw.Draw(im)
+    label(d,480,55,lap_label(t),25,colors[3])
     label(d,1360,54,f'{t/10:05.1f} s',36,white,'rm')
     for i,((name,run),color) in enumerate(zip(runs.items(),colors)):
         path = run['path']
@@ -169,11 +177,13 @@ if __name__ == '__main__':
         stdin=subprocess.PIPE) as proc:
         for i in range(last*3):
             proc.stdin.write(frame(i/3).tobytes())
-        end = frame(last,True).tobytes()
+        finish = frame(last,True)
+        finish.resize((800,450)).save(media/'results.png')
+        end = finish.tobytes()
         for _ in range(135):
             proc.stdin.write(end)
     if proc.returncode:
         raise RuntimeError('Video encoding failed')
-    subprocess.run(['ffmpeg','-loglevel','error','-y','-ss','12','-t','7','-i',str(media/'rally.mp4'),
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-ss','17','-t','7','-i',str(media/'rally.mp4'),
         '-vf','fps=12,scale=800:-1,split[a][b];[a]palettegen[p];[b][p]paletteuse',
         str(media/'preview.gif')],check=True)
