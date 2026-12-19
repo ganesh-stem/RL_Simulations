@@ -173,12 +173,12 @@ def summary():
     im = background.copy()
     d = ImageDraw.Draw(im)
     d.rectangle((0,0,1920,1080),bg)
-    label(d,150,130,'LUNAR RALLY',54)
-    label(d,1760,130,'FOSVIRTA',34,colors[3],'rm')
-    label(d,150,230,f'{len(maps)} unseen maps',47)
-    label(d,150,302,'Each controller faced the same checkpoints and craters.',30,gray)
+    label(d,150,105,'LUNAR RALLY',36)
+    label(d,1760,105,'FOSVIRTA',34,colors[3],'rm')
+    label(d,150,210,f'Performance Across {len(maps)} Unseen Maps',54)
+    label(d,150,285,'Each map has different checkpoint positions and crater locations.',32,gray)
     for x,title in [(185,'Controller'),(695,'Mean time'),(1040,'Clean finishes'),(1440,'Min. clearance')]:
-        label(d,x,420,title,31,gray)
+        label(d,x,405,title,31,gray)
     rows = []
     for i,k in enumerate(runs):
         scores = [m['scores'][k] for m in maps]
@@ -186,13 +186,12 @@ def summary():
         seconds = sum(a['ticks'] for a in scores)/(10*len(scores))
         rows.append((-clean,seconds,k,colors[i],min(a['min_clearance'] for a in scores)))
     for i,(neg,seconds,k,c,gap) in enumerate(sorted(rows)):
-        y = 515+i*110
+        y = 510+i*130
         d.rounded_rectangle((150,y-47,1770,y+47),14,panel)
         label(d,185,y,k,37,c)
         label(d,695,y,f'{seconds:.3f} s',36)
         label(d,1040,y,f'{-neg} of {len(maps)}',36)
         label(d,1440,y,f'{gap:.3f} m',36)
-    label(d,150,982,'Clearance is the closest the rover center came to a crater edge across all test maps.',26,gray)
     return im
 
 
