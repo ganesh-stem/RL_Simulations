@@ -1,0 +1,122 @@
+[
+  {
+    "transitions": 131072,
+    "success": 0,
+    "timeout": 512,
+    "validation": 22.0
+  },
+  {
+    "transitions": 262144,
+    "success": 0,
+    "timeout": 640,
+    "validation": 20.64375
+  },
+  {
+    "transitions": 393216,
+    "success": 25,
+    "timeout": 508,
+    "validation": 18.9515625
+  },
+  {
+    "transitions": 524288,
+    "success": 71,
+    "timeout": 585,
+    "validation": 19.62890625
+  },
+  {
+    "transitions": 655360,
+    "success": 139,
+    "timeout": 502,
+    "validation": 18.04921875
+  },
+  {
+    "transitions": 786432,
+    "success": 195,
+    "timeout": 462,
+    "validation": 18.85234375
+  },
+  {
+    "transitions": 917504,
+    "success": 273,
+    "timeout": 390,
+    "validation": 16.73125
+  },
+  {
+    "transitions": 1048576,
+    "success": 303,
+    "timeout": 379,
+    "validation": 16.8359375
+  },
+  {
+    "transitions": 1179648,
+    "success": 324,
+    "timeout": 367,
+    "validation": 17.128125
+  },
+  {
+    "transitions": 1310720,
+    "success": 392,
+    "timeout": 335,
+    "validation": 15.680468750000001
+  },
+  {
+    "transitions": 1441792,
+    "success": 438,
+    "timeout": 305,
+    "validation": 16.80859375
+  },
+  {
+    "transitions": 1572864,
+    "success": 470,
+    "timeout": 318,
+    "validation": 14.607812500000001
+  },
+  {
+    "transitions": 1703936,
+    "success": 442,
+    "timeout": 335,
+    "validation": 15.193750000000001
+  },
+  {
+    "transitions": 1835008,
+    "success": 480,
+    "timeout": 308,
+    "validation": 15.080468750000001
+  },
+  {
+    "transitions": 1966080,
+    "success": 410,
+    "timeout": 356,
+    "validation": 17.39765625
+  },
+  {
+    "transitions": 2097152,
+    "success": 451,
+    "timeout": 349,
+    "validation": 14.082812500000001
+  },
+  {
+    "transitions": 2228224,
+    "success": 491,
+    "timeout": 325,
+    "validation": 13.98203125
+  },
+  {
+    "transitions": 2359296,
+    "success": 417,
+    "timeout": 372,
+    "validation": 13.73984375
+  },
+  {
+    "transitions": 2490368,
+    "success": 434,
+    "timeout": 350,
+    "validation": 14.889062500000001
+  },
+  {
+    "transitions": 2621440,
+    "success": 389,
+    "timeout": 372,
+    "validation": 12.861718750000001
+  }
+]
