@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Control Lab</title>
+<style>
+body{margin:auto;max-width:1240px;padding:5vw;background:#061322;color:#eff6ff;font:17px system-ui}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:28px}
+article{border-radius:18px;overflow:hidden;background:#10283c}section{padding:22px}
+video{width:100%;display:block}h1{font-size:clamp(38px,6vw,74px);letter-spacing:-.055em;margin:10px 0}
+h2{margin:6px 0}p{color:#bbcede;line-height:1.5;margin:6px 0 18px}
+small,b,a{color:#55edcc}small{letter-spacing:2px}strong{color:#ffd272}
+summary{cursor:pointer;margin:18px 0 8px;color:#a9c6dd}header{margin-bottom:42px}
+</style><header><small>FOSVIRTA &nbsp; REINFORCEMENT LEARNING</small>
+<h1>Control Lab</h1><p>PPO, A2C, DQN and a rule-based controller compete in ten simulations. Each video follows one trial, then compares mean scores across 256 matched trials.<br>Higher scores are better within each experiment.</p></header><main><article><video controls muted playsinline preload="none" poster="retro_burn/preview.png" src="retro_burn/simulation.mp4"></video>
+<section><small>EXPERIMENT 01</small><h2>Retro Burn</h2><p>Land softly before running out of fuel</p>
+<div>PPO <b>13.519</b> &nbsp; A2C <b>12.360</b> &nbsp; DQN <b>12.566</b> &nbsp; Rule <b>7.941</b></div>
+<details><summary>How it works</summary><p>Throttle a vertical lander under gravity. The rule brakes using stopping distance. Reward tracks a height-dependent target speed and a touchdown below 2.5 m/s. Fuel and hard impacts cost points.</p><a href="retro_burn/env.py">Environment</a> &nbsp; <a href="retro_burn/results.json">Test scores</a></details></section></article><article><video controls muted playsinline preload="none" poster="ridge_runner/preview.png" src="ridge_runner/simulation.mp4"></video>
+<section><small>EXPERIMENT 02</small><h2>Ridge Runner</h2><p>Build momentum to reach the summit</p>
+<div>PPO <b>10.184</b> &nbsp; A2C <b>9.996</b> &nbsp; DQN <b>10.168</b> &nbsp; Rule <b>9.678</b></div>
+<details><summary>How it works</summary><p>The motor is too weak for a direct climb. The rule pushes with the velocity. Reward tracks gains in mechanical energy and pays a summit bonus, with a step cost while driving.</p><a href="ridge_runner/env.py">Environment</a> &nbsp; <a href="ridge_runner/results.json">Test scores</a></details></section></article><article><video controls muted playsinline preload="none" poster="balance_beam/preview.png" src="balance_beam/simulation.mp4"></video>
+<section><small>EXPERIMENT 03</small><h2>Balance Beam</h2><p>Roll the ball onto a shifting target</p>
+<div>PPO <b>105.347</b> &nbsp; A2C <b>88.300</b> &nbsp; DQN <b>104.248</b> &nbsp; Rule <b>66.725</b></div>
+<details><summary>How it works</summary><p>A motor tilts a beam with angular inertia. The target jumps every 32 ticks. The rule tilts toward the target without compensating for ball speed. Reward favors small position error and slow motion.</p><a href="balance_beam/env.py">Environment</a> &nbsp; <a href="balance_beam/results.json">Test scores</a></details></section></article><article><video controls muted playsinline preload="none" poster="ice_guard/preview.png" src="ice_guard/simulation.mp4"></video>
+<section><small>EXPERIMENT 04</small><h2>Ice Guard</h2><p>Block eight bank shots</p>
+<div>PPO <b>34.471</b> &nbsp; A2C <b>27.713</b> &nbsp; DQN <b>34.701</b> &nbsp; Rule <b>20.135</b></div>
+<details><summary>How it works</summary><p>A keeper moves vertically against pucks bouncing off the boards. The rule follows the current puck height. Each save earns five points and each miss loses five. Tracking error adds a small penalty.</p><a href="ice_guard/env.py">Environment</a> &nbsp; <a href="ice_guard/results.json">Test scores</a></details></section></article><article><video controls muted playsinline preload="none" poster="reef_survey/preview.png" src="reef_survey/simulation.mp4"></video>
+<section><small>EXPERIMENT 05</small><h2>Reef Survey</h2><p>Keep a survey sub three meters above the reef</p>
+<div>PPO <b>120.261</b> &nbsp; A2C <b>115.475</b> &nbsp; DQN <b>120.029</b> &nbsp; Rule <b>107.234</b></div>
+<details><summary>How it works</summary><p>A sub follows a sinusoidal reef with vertical currents. It senses upcoming terrain. The rule responds to current depth error. Reward favors 3 m clearance and penalizes seabed contact and power use.</p><a href="reef_survey/env.py">Environment</a> &nbsp; <a href="reef_survey/results.json">Test scores</a></details></section></article><article><video controls muted playsinline preload="none" poster="sun_store/preview.png" src="sun_store/simulation.mp4"></video>
+<section><small>EXPERIMENT 06</small><h2>Sun Store</h2><p>Cut grid costs with a solar battery</p>
+<div>PPO <b>-53.612</b> &nbsp; A2C <b>-111.379</b> &nbsp; DQN <b>-53.794</b> &nbsp; Rule <b>-53.765</b></div>
+<details><summary>How it works</summary><p>Dispatch a battery over four days of variable sun and time-of-use prices. The rule stores excess and discharges at any deficit. Reward equals negative import and battery wear costs, with a small credit for exports.</p><a href="sun_store/env.py">Environment</a> &nbsp; <a href="sun_store/results.json">Test scores</a></details></section></article><article><video controls muted playsinline preload="none" poster="floodgate/preview.png" src="floodgate/simulation.mp4"></video>
+<section><small>EXPERIMENT 07</small><h2>Floodgate</h2><p>Buffer storm surges without flooding downstream</p>
+<div>PPO <b>105.966</b> &nbsp; A2C <b>83.625</b> &nbsp; DQN <b>102.971</b> &nbsp; Rule <b>81.874</b></div>
+<details><summary>How it works</summary><p>Choose reservoir discharge using current storage and an inflow forecast. The rule opens the gate after storage rises. Spill, high downstream discharge and deviation from target storage reduce the score.</p><a href="floodgate/env.py">Environment</a> &nbsp; <a href="floodgate/results.json">Test scores</a></details></section></article><article><video controls muted playsinline preload="none" poster="sky_lift/preview.png" src="sky_lift/simulation.mp4"></video>
+<section><small>EXPERIMENT 08</small><h2>Sky Lift</h2><p>Collect waiting passengers on six floors</p>
+<div>PPO <b>28.074</b> &nbsp; A2C <b>-80.155</b> &nbsp; DQN <b>28.163</b> &nbsp; Rule <b>-9.147</b></div>
+<details><summary>How it works</summary><p>An express lift moves one floor or opens its doors to collect up to six riders. Collected riders exit the queue immediately. Demand shifts between upper and lower floors. The rule heads to the longest queue. Reward counts riders collected minus waiting and movement costs.</p><a href="sky_lift/env.py">Environment</a> &nbsp; <a href="sky_lift/results.json">Test scores</a></details></section></article><article><video controls muted playsinline preload="none" poster="orbit_link/preview.png" src="orbit_link/simulation.mp4"></video>
+<section><small>EXPERIMENT 09</small><h2>Orbit Link</h2><p>Collect images and transmit them during ground passes</p>
+<div>PPO <b>31.324</b> &nbsp; A2C <b>28.504</b> &nbsp; DQN <b>31.319</b> &nbsp; Rule <b>23.271</b></div>
+<details><summary>How it works</summary><p>A satellite charges in sunlight and spends energy on imaging and radio use. Its buffer holds ten images. The rule images whenever it cannot transmit. Each delivered image earns a point. Wasted commands and depleted batteries cost points.</p><a href="orbit_link/env.py">Environment</a> &nbsp; <a href="orbit_link/results.json">Test scores</a></details></section></article><article><video controls muted playsinline preload="none" poster="fire_watch/preview.png" src="fire_watch/simulation.mp4"></video>
+<section><small>EXPERIMENT 10</small><h2>Fire Watch</h2><p>Dispatch one helicopter across four fire zones</p>
+<div>PPO <b>77.280</b> &nbsp; A2C <b>71.951</b> &nbsp; DQN <b>77.413</b> &nbsp; Rule <b>78.078</b></div>
+<details><summary>How it works</summary><p>Choose one of four zones for each water drop. Wind shifts the growth rate and a hot zone heats its eastern neighbor. The rule always attacks the hottest zone. Reward penalizes total heat and critical zones. This is an abstract resource allocation model.</p><a href="fire_watch/env.py">Environment</a> &nbsp; <a href="fire_watch/results.json">Test scores</a></details></section></article></main>
+<script>document.querySelectorAll('video').forEach(v=>v.onplay=()=>document.querySelectorAll('video').forEach(w=>{if(w!==v)w.pause()}))</script></html>
